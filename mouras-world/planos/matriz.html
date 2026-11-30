@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matriz de Planos | Mouras-World</title>
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        colors: { brand: {
+          dark: '#0A0612', card: '#120B1E', surface: '#1A1030', border: '#241A3A',
+          primary: '#7C3AED', primaryHover: '#5B21B6', accent: '#C084FC', accentGlow: '#A855F7'
+        }},
+        fontFamily: { sans: ['Inter','system-ui','sans-serif'], display: ['Syne','Inter','sans-serif'] }
+      }}
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/anim.css">
+  <style>
+    body { background-color:#0A0612; color:#F1F0F5; font-family:'Inter',sans-serif; overflow-x:hidden; }
+    h1,h2,h3,h4,.font-display { font-family:'Syne','Inter',sans-serif; }
+    .brand-gradient-text { background:linear-gradient(135deg,#A855F7 0%,#7C3AED 50%,#5B21B6 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .accent-gradient-text { background:linear-gradient(135deg,#E9D5FF 0%,#C084FC 50%,#7C3AED 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .glass-card { background:rgba(18,11,30,0.75); backdrop-filter:blur(12px); border:1px solid rgba(124,58,237,0.2); }
+    .glass-card-hover:hover { border-color:rgba(168,85,247,0.5); transform:translateY(-3px); transition:all .25s ease; }
+    .badge-glow { box-shadow:0 0 15px rgba(124,58,237,0.3); }
+    .check { color:#10B981; font-weight:700; }
+    .nope { color:#EF4444; font-weight:700; }
+    .limit { color:#FBBF24; font-weight:600; font-size:0.85rem; }
+  </style>
+</head>
+<body class="selection:bg-purple-500 selection:text-white">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 glass-card border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-2.5 group shrink-0">
+        <img src="../assets/logo.png" alt="Mouras-World" class="w-9 h-9 object-contain group-hover:scale-105 transition-transform duration-300">
+        <div class="leading-none">
+          <span class="text-sm font-black tracking-wide text-white">MOURAS<span class="text-brand-primary">-WORLD</span></span>
+          <span class="text-[8px] uppercase tracking-[0.2em] text-brand-accent block font-semibold mt-0.5">Matriz de Planos</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 text-[13px] font-medium text-slate-300">
+        <a href="../index.html" class="hover:text-brand-primary transition">Início</a>
+        <a href="../comunidade/index.html" class="hover:text-brand-primary transition">Comunidade</a>
+        <a href="../academy/index.html" class="hover:text-brand-primary transition">Academy</a>
+        <a href="../criar/index.html" class="hover:text-brand-primary transition">Criar</a>
+        <a href="../laboratorio/index.html" class="hover:text-brand-primary transition">Laboratório</a>
+        <a href="../ia/index.html" class="hover:text-brand-primary transition">Moura.ai</a>
+        <a href="../conectores/index.html" class="hover:text-brand-primary transition">Conectores</a>
+        <a href="../planos/index.html" class="hover:text-brand-accent transition">Planos</a>
+      </nav>
+      <a href="../comunidade/index.html#entrar" class="hidden sm:flex px-4 py-2 rounded-lg font-bold text-[13px] bg-gradient-to-r from-brand-primary to-purple-700 text-white hover:from-purple-500 hover:to-brand-primary transition-all shadow-md items-center gap-1.5">
+        Entrar na Comunidade
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="py-20 bg-brand-dark border-t border-brand-border">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-card border border-brand-primary/40 text-xs font-semibold text-brand-accent mb-5 badge-glow">
+        <span class="w-2 h-2 rounded-full bg-brand-primary pulse-ring"></span>
+        Comparativo completo
+      </div>
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight mb-5">
+        Qual plano é <span class="brand-gradient-text">ideal pra você</span>?
+      </h1>
+      <p class="text-lg text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed">
+        Cada plano foi pensado pra ajudar você a crescer no seu ritmo. Comece grátis, evolua quando precisar. Os limites não prejudicam — eles guiam.
+      </p>
+    </div>
+  </section>
+
+  <!-- MATRIZ -->
+  <section class="py-20 bg-brand-card border-t border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="border-b border-brand-border">
+              <th class="text-left py-4 px-4 text-slate-400 font-semibold">Funcionalidade</th>
+              <th class="text-center py-4 px-4 text-slate-300 font-bold">Essencial<br><span class="text-xs text-slate-500 font-normal">Grátis</span></th>
+              <th class="text-center py-4 px-4 text-brand-accent font-bold">Pro<br><span class="text-xs text-slate-500 font-normal">R$ 59,90/mês</span></th>
+              <th class="text-center py-4 px-4 text-brand-accent font-bold">Max<br><span class="text-xs text-slate-500 font-normal">R$ 59,90/mês</span></th>
+              <th class="text-center py-4 px-4 text-brand-accent font-bold">Infinity<br><span class="text-xs text-slate-500 font-normal">R$ 1.497 único</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-brand-border/50 hover:bg-brand-surface/30 transition">
+              <td class="py-3 px-4 text-white font-medium">Conectores de redes sociais</td>
+              <td class="text-center py-3 px-4 limit">1 (WhatsApp)</td>
+              <td class="text-center py-3 px-4 limit">3 (WhatsApp + Instagram + Facebook)</td>
+              <td class="text-center py-3 px-4 limit">6 (todos)</td>
+              <td class="text-center py-3 px-4 check">Ilimitado + API própria</td>
+            </tr>
+            <tr class="border-b border-brand-border/50 hover:bg-brand-surface/30 transition">
+              <td class="py-3 px-4 text-white font-medium">Automações ativas</td>
+              <td class="text-center py-3 px-4 limit">2</td>
+              <td class="text-center py-3 px-4 limit">10</td>
+              <td class="text-center py-3 px-4 limit">Ilimitado</td>
+              <td class="text-center py-3 px-4 check">Ilimitado</td>
+            </tr>
+            <tr class="border-b border-brand-border/50 hover:bg-brand-surface/30 transition">
+              <td class="py-3 px-4 text-white font-medium">Academy (cursos)</td>
+              <td class="text-center py-3 px-4 limit">Básico</td>
+              <td class="text-center py-3 px-4 check">Completo</td>
+              <td class="text-center py-3 px-4 check">Completo + ao vivo</td>
+              <td class="text-center py-3 px-4 check">Completo + ao vivo + mentoria</td>
+            </tr>
+            <tr class="border-b border-brand-border/50 hover:bg-brand-surface/30 transition">
+              <td class="py-3 px-4 text-white font-medium">Criador (imagens/vídeos)</td>
+              <td class="text-center py-3 px-4 limit">5/mês</td>
+              <td class="text-center py-3 px-4 limit">50/mês</td>
+              <td class="text-center py-3 px-4 check">Ilimitado</td>
+              <td class="text-center py-3 px-4 check">Ilimitado</td>
+            </tr>
+            <tr class="border-b border-brand-border/50 hover:bg-brand-surface/30 transition">
+              <td class="py-3 px-4 text-white font-medium">Comunidade</td>
+              <td class="text-center py-3 px-4 limit">Leitura</td>
+              <td class="text-center py-3 px-4 check">Postar + comentar</td>
+              <td class="text-center py-3 px-4 check">Postar + moderar</td>
+              <td class="text-center py-3 px-4 check">Admin</td>
+            </tr>
+            <tr class="border-b border-brand-border/50 hover:bg-brand-surface/30 transition">
+              <td class="py-3 px-4 text-white font-medium">Laboratório</td>
+              <td class="text-center py-3 px-4 limit">Participar</td>
+              <td class="text-center py-3 px-4 check">Criar bots</td>
+              <td class="text-center py-3 px-4 check">Criar + publicar</td>
+              <td class="text-center py-3 px-4 check">Criar + publicar + monetizar</td>
+            </tr>
+            <tr class="border-b border-brand-border/50 hover:bg-brand-surface/30 transition">
+              <td class="py-3 px-4 text-white font-medium">Afiliados</td>
+              <td class="text-center py-3 px-4 nope">—</td>
+              <td class="text-center py-3 px-4 limit">Sim (10%)</td>
+              <td class="text-center py-3 px-4 limit">Sim (20%)</td>
+              <td class="text-center py-3 px-4 limit">Sim (30%)</td>
+            </tr>
+            <tr class="border-b border-brand-border/50 hover:bg-brand-surface/30 transition">
+              <td class="py-3 px-4 text-white font-medium">Suporte</td>
+              <td class="text-center py-3 px-4 limit">Comunidade</td>
+              <td class="text-center py-3 px-4 check">Email</td>
+              <td class="text-center py-3 px-4 check">Prioritário</td>
+              <td class="text-center py-3 px-4 check">Dedicado</td>
+            </tr>
+            <tr class="border-b border-brand-border/50 hover:bg-brand-surface/30 transition">
+              <td class="py-3 px-4 text-white font-medium">Moura.ai (bots)</td>
+              <td class="text-center py-3 px-4 limit">1 bot</td>
+              <td class="text-center py-3 px-4 limit">5 bots</td>
+              <td class="text-center py-3 px-4 limit">20 bots</td>
+              <td class="text-center py-3 px-4 check">Ilimitado</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- CTA -->
+      <div class="mt-12 text-center">
+        <h3 class="text-2xl font-bold text-white mb-3">Comece grátis, evolua quando precisar</h3>
+        <p class="text-slate-400 mb-6 max-w-xl mx-auto">O plano Essencial é gratuito pra sempre. Os limites foram pensados pra você começar sem pressão e crescer no seu ritmo.</p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="../conta/index.html" class="px-8 py-4 rounded-xl font-extrabold bg-gradient-to-r from-brand-primary via-purple-500 to-purple-700 text-white hover:opacity-95 shadow-xl transition-all">Criar conta grátis</a>
+          <a href="../planos/index.html" class="px-8 py-4 rounded-xl font-bold bg-brand-card border border-brand-border text-white hover:border-brand-accent/50 hover:text-brand-accent transition-all">Ver planos e preços</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 border-t border-brand-border text-center text-xs text-slate-500 relative z-10">
+    <div class="max-w-6xl mx-auto px-4">
+      © 2026 Mouras-World · Desenvolvido por Gabriel Moura ·
+      <a href="../index.html" class="hover:text-white transition">Voltar para Home</a>
+    </div>
+  </footer>
+
+</body>
+</html>

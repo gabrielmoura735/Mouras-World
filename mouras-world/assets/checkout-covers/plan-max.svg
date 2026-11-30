@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" fill="none">
+  <defs>
+    <linearGradient id="background" x1="70" y1="40" x2="1010" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1030"/>
+      <stop offset="1" stop-color="#0A0612"/>
+    </linearGradient>
+    <linearGradient id="card" x1="610" y1="410" x2="960" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#35175F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" rx="40" fill="url(#background)"/>
+  <circle cx="845" cy="485" r="300" fill="#A855F7" fill-opacity=".08"/>
+  <circle cx="270" cy="830" r="230" fill="#7C3AED" fill-opacity=".06"/>
+  <rect x="28" y="28" width="1024" height="1024" rx="34" stroke="#392654" stroke-width="2"/>
+  <rect x="68" y="46" width="148" height="148" rx="26" fill="#090511" stroke="#392654"/>
+  <image href="../logo.png" x="80" y="58" width="124" height="124" preserveAspectRatio="xMidYMid meet"/>
+  <text x="238" y="111" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="1">MOURAS-WORLD</text>
+  <text x="240" y="148" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ÁREA DE MEMBROS</text>
+  <path d="M72 226h936" stroke="#392654"/>
+  <text x="76" y="296" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3">PLANO</text>
+  <text x="72" y="395" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="86" font-weight="800">Max</text>
+  <text x="76" y="455" fill="#D9D3E5" font-family="Inter,Arial,sans-serif" font-size="26">Mais recursos e calls agendadas</text>
+  <text x="76" y="496" fill="#D9D3E5" font-family="Inter,Arial,sans-serif" font-size="26">para avançar em projetos.</text>
+  <rect x="72" y="548" width="316" height="62" rx="31" fill="#241A3A" stroke="#57327E"/>
+  <circle cx="108" cy="579" r="8" fill="#C084FC"/>
+  <text x="130" y="587" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">36 recursos previstos</text>
+  <rect x="585" y="414" width="418" height="408" rx="26" fill="#10091C" stroke="#57327E" stroke-width="2"/>
+  <text x="620" y="461" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">PROJETOS EM MOVIMENTO</text>
+  <rect x="620" y="486" width="347" height="2" fill="#392654"/>
+  <rect x="620" y="512" width="101" height="200" rx="14" fill="#1A1030"/>
+  <rect x="735" y="512" width="101" height="200" rx="14" fill="#1A1030"/>
+  <rect x="850" y="512" width="117" height="200" rx="14" fill="#1A1030"/>
+  <text x="634" y="542" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">IDEIAS</text>
+  <text x="749" y="542" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">PLANOS</text>
+  <text x="864" y="542" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">EM CURSO</text>
+  <rect x="632" y="562" width="77" height="55" rx="9" fill="url(#card)"/>
+  <rect x="632" y="628" width="77" height="55" rx="9" fill="#241A3A" stroke="#392654"/>
+  <rect x="747" y="562" width="77" height="68" rx="9" fill="#241A3A" stroke="#392654"/>
+  <rect x="747" y="642" width="77" height="41" rx="9" fill="#35175F"/>
+  <rect x="862" y="562" width="92" height="75" rx="9" fill="#35175F"/>
+  <rect x="862" y="649" width="92" height="34" rx="9" fill="#241A3A" stroke="#392654"/>
+  <circle cx="671" cy="590" r="9" fill="#E9D5FF"/>
+  <path d="M762 589h46m-46 12h34m78-12h57m-57 12h41" stroke="#A09BB5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M72 928h936" stroke="#392654"/>
+  <text x="76" y="976" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">PRÉVIA DO PLANO · PLATAFORMA EM DESENVOLVIMENTO</text>
+</svg>

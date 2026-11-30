@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs><radialGradient id="bg" cx="50%" cy="40%" r="70%"><stop offset="0%" stop-color="#1a1030"/><stop offset="100%" stop-color="#0a0612"/></radialGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#c084fc"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#c084fc" stroke-width="1"><path d="M0 200 H1920 M0 400 H1920 M0 600 H1920 M0 800 H1920"/></g>
+  <g filter="url(#glow)" transform="translate(960 540)">
+    <path d="M-260 140 C-140 140 -140 -140 0 -140 C140 -140 140 140 260 140" fill="none" stroke="url(#neon)" stroke-width="5" stroke-dasharray="16 10"/>
+    <circle cx="-260" cy="140" r="22" fill="#7c3aed"/><circle cx="0" cy="-140" r="22" fill="#c084fc"/><circle cx="260" cy="140" r="22" fill="#7c3aed"/>
+    <path d="M-260 -60 L-160 -60 L-160 40 Z" fill="#c084fc" opacity="0.3" transform="translate(40 -20)"/>
+    <path d="M180 0 L320 0 L320 120 L200 120 Z" fill="none" stroke="#c084fc" stroke-width="3"/>
+  </g>
+  <text x="960" y="900" font-family="Inter, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f1f0f5">Mouras-World · Trilha da Academy</text>
+</svg>

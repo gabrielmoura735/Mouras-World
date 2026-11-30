@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="background" x1="70" y1="20" x2="890" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1030"/>
+      <stop offset="1" stop-color="#0A0612"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="112" y1="220" x2="255" y2="335" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="28" fill="url(#background)"/>
+  <rect x="58" y="46" width="844" height="448" rx="22" fill="#10091C" stroke="#392654"/>
+  <path d="M58 104h844" stroke="#392654"/>
+  <circle cx="88" cy="75" r="6" fill="#A855F7"/>
+  <circle cx="108" cy="75" r="6" fill="#5B21B6"/>
+  <circle cx="128" cy="75" r="6" fill="#33264A"/>
+  <text x="164" y="81" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">CALENDARIO EDITORIAL</text>
+  <text x="88" y="151" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">Temas organizados por data</text>
+  <text x="88" y="178" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="13">Uma visão conceitual do planejamento de publicações.</text>
+  <rect x="88" y="202" width="784" height="202" rx="16" fill="#171025" stroke="#33264A"/>
+  <path d="M88 251h784M88 302h784M88 353h784M200 202v202M312 202v202M424 202v202M536 202v202M648 202v202M760 202v202" stroke="#33264A"/>
+  <text x="114" y="232" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">SEG</text>
+  <text x="226" y="232" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">TER</text>
+  <text x="338" y="232" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">QUA</text>
+  <text x="450" y="232" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">QUI</text>
+  <text x="562" y="232" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">SEX</text>
+  <text x="674" y="232" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">SÁB</text>
+  <text x="786" y="232" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">DOM</text>
+  <rect x="210" y="260" width="90" height="33" rx="8" fill="url(#mark)"/>
+  <rect x="434" y="311" width="90" height="33" rx="8" fill="#392654" stroke="#7C3AED"/>
+  <rect x="658" y="362" width="90" height="33" rx="8" fill="#241A3A" stroke="#A855F7"/>
+  <circle cx="225" cy="276" r="4" fill="#FFFFFF"/>
+  <circle cx="449" cy="327" r="4" fill="#C084FC"/>
+  <circle cx="673" cy="378" r="4" fill="#C084FC"/>
+  <rect x="88" y="430" width="784" height="32" rx="10" fill="#241A3A"/>
+  <text x="110" y="451" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">ILUSTRAÇÃO CONCEITUAL · NÃO É UMA TELA FUNCIONAL</text>
+</svg>

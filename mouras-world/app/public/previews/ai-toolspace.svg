@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%"><stop offset="0%" stop-color="#1a1030"/><stop offset="100%" stop-color="#0a0612"/></radialGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#c084fc"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#c084fc" stroke-width="1">
+    <path d="M0 200 H1920 M0 400 H1920 M0 600 H1920 M0 800 H1920 M200 0 V1080 M400 0 V1080 M600 0 V1080 M800 0 V1080 M1000 0 V1080 M1200 0 V1080 M1400 0 V1080 M1600 0 V1080 M1800 0 V1080"/>
+  </g>
+  <g filter="url(#glow)" transform="translate(960 540)">
+    <path d="M-120 -60 L0 -120 L120 -60 L120 60 L0 120 L-120 60 Z" fill="url(#neon)" opacity="0.25"/>
+    <path d="M-120 -60 L0 -120 L120 -60 M-120 60 L0 120 L120 60" stroke="#c084fc" stroke-width="3" fill="none"/>
+    <circle r="20" fill="#c084fc"/><circle cx="-60" cy="-60" r="10" fill="#7c3aed"/><circle cx="60" cy="-60" r="10" fill="#7c3aed"/><circle cx="-60" cy="60" r="10" fill="#7c3aed"/><circle cx="60" cy="60" r="10" fill="#7c3aed"/>
+  </g>
+  <text x="960" y="900" font-family="Inter, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f1f0f5">Mouras-World · Espaço de ferramentas de IA</text>
+</svg>

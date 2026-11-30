@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" fill="none">
+  <defs>
+    <linearGradient id="background" x1="70" y1="50" x2="1010" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1030"/>
+      <stop offset="1" stop-color="#0A0612"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="600" y1="370" x2="960" y2="810" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C084FC"/>
+      <stop offset=".52" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#30165A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" rx="40" fill="url(#background)"/>
+  <circle cx="850" cy="480" r="290" fill="#7C3AED" fill-opacity=".08"/>
+  <circle cx="875" cy="875" r="220" fill="#A855F7" fill-opacity=".06"/>
+  <rect x="28" y="28" width="1024" height="1024" rx="34" stroke="#392654" stroke-width="2"/>
+  <rect x="68" y="46" width="148" height="148" rx="26" fill="#090511" stroke="#392654"/>
+  <image href="../logo.png" x="80" y="58" width="124" height="124" preserveAspectRatio="xMidYMid meet"/>
+  <text x="238" y="111" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="1">MOURAS-WORLD</text>
+  <text x="240" y="148" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ÁREA DE MEMBROS</text>
+  <path d="M72 226h936" stroke="#392654"/>
+  <text x="76" y="296" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3">PLANO</text>
+  <text x="72" y="395" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="86" font-weight="800">Pro</text>
+  <text x="76" y="455" fill="#D9D3E5" font-family="Inter,Arial,sans-serif" font-size="27">Mais opções para criar, estudar</text>
+  <text x="76" y="496" fill="#D9D3E5" font-family="Inter,Arial,sans-serif" font-size="27">e testar novas rotinas.</text>
+  <rect x="72" y="548" width="316" height="62" rx="31" fill="#241A3A" stroke="#57327E"/>
+  <circle cx="108" cy="579" r="8" fill="#C084FC"/>
+  <text x="130" y="587" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">21 recursos previstos</text>
+  <circle cx="790" cy="620" r="192" fill="url(#orb)" fill-opacity=".16"/>
+  <circle cx="790" cy="620" r="145" stroke="#A855F7" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="790" cy="620" r="105" fill="url(#orb)" fill-opacity=".3"/>
+  <rect x="596" y="412" width="385" height="424" rx="26" fill="#10091C" stroke="#57327E" stroke-width="2"/>
+  <rect x="624" y="444" width="112" height="10" rx="5" fill="#A855F7"/>
+  <text x="624" y="493" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">IDEIA EM ANDAMENTO</text>
+  <rect x="624" y="523" width="318" height="82" rx="14" fill="#1A1030"/>
+  <text x="647" y="557" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">RASCUNHO</text>
+  <rect x="647" y="576" width="245" height="8" rx="4" fill="#48335F"/>
+  <rect x="624" y="625" width="148" height="54" rx="13" fill="#7C3AED"/>
+  <text x="651" y="659" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">Explorar</text>
+  <circle cx="884" cy="718" r="36" fill="#241A3A" stroke="#A855F7"/>
+  <path d="M884 697v42m-21-21h42" stroke="#C084FC" stroke-width="4" stroke-linecap="round"/>
+  <path d="M72 928h936" stroke="#392654"/>
+  <text x="76" y="976" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">PRÉVIA DO PLANO · PLATAFORMA EM DESENVOLVIMENTO</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" fill="none">
+  <defs>
+    <linearGradient id="background" x1="70" y1="40" x2="1010" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1030"/>
+      <stop offset="1" stop-color="#0A0612"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="660" y1="420" x2="963" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9D5FF"/>
+      <stop offset=".42" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#5B21B6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" rx="40" fill="url(#background)"/>
+  <circle cx="820" cy="610" r="335" fill="#7C3AED" fill-opacity=".07"/>
+  <circle cx="215" cy="875" r="195" fill="#A855F7" fill-opacity=".06"/>
+  <rect x="28" y="28" width="1024" height="1024" rx="34" stroke="#392654" stroke-width="2"/>
+  <rect x="68" y="46" width="148" height="148" rx="26" fill="#090511" stroke="#392654"/>
+  <image href="../logo.png" x="80" y="58" width="124" height="124" preserveAspectRatio="xMidYMid meet"/>
+  <text x="238" y="111" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="1">MOURAS-WORLD</text>
+  <text x="240" y="148" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ÁREA DE MEMBROS</text>
+  <path d="M72 226h936" stroke="#392654"/>
+  <text x="76" y="296" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3">PLANO</text>
+  <text x="72" y="395" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="78" font-weight="800">Infinity</text>
+  <text x="76" y="455" fill="#D9D3E5" font-family="Inter,Arial,sans-serif" font-size="26">Mais recursos avançados</text>
+  <text x="76" y="496" fill="#D9D3E5" font-family="Inter,Arial,sans-serif" font-size="26">e acesso vitalício.</text>
+  <rect x="72" y="548" width="365" height="62" rx="31" fill="#241A3A" stroke="#57327E"/>
+  <circle cx="108" cy="579" r="8" fill="#C084FC"/>
+  <text x="130" y="587" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">55 recursos previstos</text>
+  <ellipse cx="790" cy="640" rx="213" ry="104" transform="rotate(-29 790 640)" stroke="url(#orbit)" stroke-width="3"/>
+  <ellipse cx="790" cy="640" rx="213" ry="104" transform="rotate(29 790 640)" stroke="#7C3AED" stroke-opacity=".9" stroke-width="3"/>
+  <circle cx="790" cy="640" r="86" fill="url(#orbit)" fill-opacity=".25" stroke="#A855F7" stroke-width="2"/>
+  <circle cx="790" cy="640" r="43" fill="url(#orbit)"/>
+  <circle cx="606" cy="539" r="13" fill="#E9D5FF"/>
+  <circle cx="975" cy="542" r="13" fill="#C084FC"/>
+  <circle cx="789" cy="406" r="13" fill="#A855F7"/>
+  <circle cx="889" cy="741" r="13" fill="#E9D5FF"/>
+  <circle cx="688" cy="742" r="13" fill="#C084FC"/>
+  <path d="M72 928h936" stroke="#392654"/>
+  <text x="76" y="976" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">PRÉVIA DO PLANO · PLATAFORMA EM DESENVOLVIMENTO</text>
+</svg>

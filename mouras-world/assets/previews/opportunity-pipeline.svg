@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="background" x1="70" y1="20" x2="890" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1030"/>
+      <stop offset="1" stop-color="#0A0612"/>
+    </linearGradient>
+    <linearGradient id="highlight" x1="112" y1="222" x2="335" y2="385" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="28" fill="url(#background)"/>
+  <rect x="58" y="46" width="844" height="448" rx="22" fill="#10091C" stroke="#392654"/>
+  <path d="M58 104h844" stroke="#392654"/>
+  <circle cx="88" cy="75" r="6" fill="#A855F7"/>
+  <circle cx="108" cy="75" r="6" fill="#5B21B6"/>
+  <circle cx="128" cy="75" r="6" fill="#33264A"/>
+  <text x="164" y="81" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PROJETOS E OPORTUNIDADES</text>
+  <text x="88" y="151" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">Acompanhar cada etapa</text>
+  <text x="88" y="178" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="13">Uma visão conceitual para organizar projetos e oportunidades.</text>
+  <rect x="88" y="207" width="784" height="195" rx="16" fill="#171025" stroke="#33264A"/>
+  <rect x="108" y="229" width="170" height="151" rx="12" fill="#1A1030"/>
+  <rect x="294" y="229" width="170" height="151" rx="12" fill="#1A1030"/>
+  <rect x="480" y="229" width="170" height="151" rx="12" fill="#1A1030"/>
+  <rect x="666" y="229" width="186" height="151" rx="12" fill="#1A1030"/>
+  <text x="126" y="258" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">IDEIAS</text>
+  <text x="312" y="258" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">EM CONTATO</text>
+  <text x="498" y="258" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">EM ANDAMENTO</text>
+  <text x="684" y="258" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">CONCLUÍDOS</text>
+  <rect x="120" y="274" width="146" height="39" rx="8" fill="url(#highlight)"/>
+  <rect x="120" y="322" width="146" height="39" rx="8" fill="#241A3A" stroke="#392654"/>
+  <rect x="306" y="274" width="146" height="39" rx="8" fill="#241A3A" stroke="#392654"/>
+  <rect x="492" y="274" width="146" height="39" rx="8" fill="#241A3A" stroke="#392654"/>
+  <rect x="678" y="274" width="162" height="39" rx="8" fill="#241A3A" stroke="#392654"/>
+  <circle cx="138" cy="294" r="5" fill="#FFFFFF"/>
+  <path d="M328 291h95m-95 8h64m94-8h94m-94 8h62m97-8h108m-108 8h73" stroke="#A09BB5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="88" y="430" width="784" height="32" rx="10" fill="#241A3A"/>
+  <text x="110" y="451" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">ILUSTRAÇÃO CONCEITUAL · NÃO É UMA TELA FUNCIONAL</text>
+</svg>

@@ -8,6 +8,23 @@ const plans = [
     count: 12,
     summary: "Aprenda, conheça as ferramentas e organize suas primeiras ideias.",
     calls: "1–2 sessões em grupo por fim de semana. O acesso depende de solicitação e aprovação.",
+    purchaseCover: null,
+    carouselCover: {
+      categoryId: "academy",
+      src: "../assets/previews/academy-board.svg",
+      alt: "Prévia conceitual do plano Essencial, com trilhas de aprendizado",
+      title: "Plano Essencial",
+      description: "12 recursos previstos para começar a aprender e organizar ideias.",
+    },
+    checkoutOptions: [
+      {
+        label: "Acesso Livre",
+        price: "Gratuito",
+        detail: "Cadastre-se e explore a plataforma",
+        action: "Criar Conta Gratuita 🚀",
+        checkoutUrl: "../conta/index.html",
+      },
+    ],
     limits: { ai: 3, content: 3, automation: 2, academy: 2, business: 2 },
   },
   {
@@ -19,6 +36,33 @@ const plans = [
     count: 21,
     summary: "Mais opções para criar, estudar e testar rotinas.",
     calls: "1–2 sessões em grupo por fim de semana.",
+    purchaseCover: {
+      src: "../assets/checkout-covers/plan-pro.png",
+      alt: "Capa de compra do plano Pro: mais opções para criar, estudar e testar rotinas.",
+    },
+    carouselCover: {
+      categoryId: "ai",
+      src: "../assets/previews/ai-workspace.svg",
+      alt: "Prévia conceitual do plano Pro, com ferramentas de IA",
+      title: "IA e modelos",
+      description: "21 recursos previstos para criar, estudar e testar rotinas.",
+    },
+    checkoutOptions: [
+      {
+        label: "Pagar por mês",
+        price: "R$ 39,90/mês",
+        detail: "6 cobranças · R$ 239,40 no total",
+        action: "Pagar por mês",
+        checkoutUrl: "https://pay.bilion.com.br/4b4412f6-4409-466c-a527-ea77f2ee3b4c",
+      },
+      {
+        label: "Pagar o período completo",
+        price: "R$ 239,40 à vista",
+        detail: "Plano Pro por 6 meses",
+        action: "Pagar 6 meses de uma vez",
+        checkoutUrl: "https://pay.bilion.com.br/2ea12462-c265-46bb-8e9b-78636c4917db",
+      },
+    ],
     limits: { ai: 5, content: 5, automation: 4, academy: 4, business: 3 },
   },
   {
@@ -30,6 +74,33 @@ const plans = [
     count: 36,
     summary: "Mais recursos e calls agendadas para avançar em projetos.",
     calls: "Calls agendadas com o Gabriel.",
+    purchaseCover: {
+      src: "../assets/checkout-covers/plan-max.png",
+      alt: "Capa de compra do plano Max: mais recursos e calls para avançar em projetos.",
+    },
+    carouselCover: {
+      categoryId: "business",
+      src: "../assets/previews/business-dashboard.svg",
+      alt: "Prévia conceitual do plano Max, com organização de projetos e resultados",
+      title: "Organização e resultados",
+      description: "36 recursos previstos para desenvolver projetos com mais opções.",
+    },
+    checkoutOptions: [
+      {
+        label: "Pagar por mês",
+        price: "R$ 59,90/mês",
+        detail: "12 cobranças · R$ 718,80 no total",
+        action: "Falar com Gabriel no WhatsApp",
+        checkoutUrl: "https://pay.bilion.com.br/67fec97b-e1cb-4750-bf69-afd40966a6ad",
+      },
+      {
+        label: "Pagar o período completo",
+        price: "R$ 718,80 à vista",
+        detail: "Plano Max por 12 meses",
+        action: "Assinar 12 Meses",
+        checkoutUrl: "https://pay.bilion.com.br/d7b5aabf-58a1-4d87-ac18-4feeddd01232",
+      },
+    ],
     limits: { ai: 8, content: 8, automation: 7, academy: 7, business: 6 },
   },
   {
@@ -41,6 +112,26 @@ const plans = [
     count: 55,
     summary: "Acesso vitalício e maior seleção de recursos avançados.",
     calls: "Calls agendadas com o Gabriel.",
+    purchaseCover: {
+      src: "../assets/checkout-covers/plan-infinity.png",
+      alt: "Capa de compra do plano Infinity: acesso vitalício e recursos avançados.",
+    },
+    carouselCover: {
+      categoryId: "automation",
+      src: "../assets/previews/automation-flow.svg",
+      alt: "Prévia conceitual do plano Infinity, com fluxos de automação",
+      title: "Automação e bots",
+      description: "55 recursos previstos, incluindo opções avançadas de automação e mídia.",
+    },
+    checkoutOptions: [
+      {
+        label: "Pagamento único",
+        price: "R$ 1.497,00",
+        detail: "Acesso vitalício",
+        action: "Garantir Vaga Vitalícia no WhatsApp",
+        checkoutUrl: "https://pay.bilion.com.br/c51db06a-67cf-4900-87d1-a7ba62f198f4",
+      },
+    ],
     limits: { ai: 12, content: 12, automation: 11, academy: 10, business: 10 },
   },
 ];
@@ -135,28 +226,74 @@ const categories = [
 
 const slides = [
   {
+    categoryId: "ai",
     src: "../assets/previews/ai-workspace.svg",
     alt: "Ilustração conceitual do espaço de ferramentas de IA",
     title: "IA e modelos",
     description: "Ideias, prompts e recursos de IA em uma área organizada.",
   },
   {
+    categoryId: "ai",
+    src: "../assets/previews/prompt-library.svg",
+    alt: "Prévia conceitual de uma biblioteca de prompts organizada por tarefa",
+    title: "Biblioteca de prompts",
+    description: "Instruções e exemplos agrupados para diferentes tarefas.",
+  },
+  {
+    categoryId: "content",
     src: "../assets/previews/content-studio.svg",
     alt: "Ilustração conceitual de um estúdio de criação de conteúdo",
     title: "Criação de conteúdo",
     description: "Planejamento visual para textos, posts e materiais.",
   },
   {
+    categoryId: "content",
+    src: "../assets/previews/editorial-calendar.svg",
+    alt: "Prévia conceitual de um calendário editorial",
+    title: "Calendário editorial",
+    description: "Temas e publicações apresentados em uma visão por datas.",
+  },
+  {
+    categoryId: "automation",
     src: "../assets/previews/automation-flow.svg",
     alt: "Ilustração conceitual de uma rotina com agentes e automações",
     title: "Automação e bots",
     description: "Fluxos e agentes apresentados em uma prévia visual.",
   },
   {
+    categoryId: "automation",
+    src: "../assets/previews/agent-orchestration.svg",
+    alt: "Prévia conceitual de agentes trabalhando com revisão humana",
+    title: "Agentes e revisão",
+    description: "Etapas planejadas com agentes e conferência humana.",
+  },
+  {
+    categoryId: "academy",
     src: "../assets/previews/academy-board.svg",
     alt: "Ilustração conceitual da área de aprendizado da Mouras Academy",
     title: "Academy e projetos",
     description: "Trilhas de aprendizado e projetos em um só lugar.",
+  },
+  {
+    categoryId: "academy",
+    src: "../assets/previews/guided-learning.svg",
+    alt: "Prévia conceitual de trilhas guiadas de aprendizado",
+    title: "Trilhas guiadas",
+    description: "Aulas, projetos e progresso reunidos em uma jornada.",
+  },
+  {
+    categoryId: "business",
+    src: "../assets/previews/business-dashboard.svg",
+    alt: "Ilustração conceitual de um painel de organização e resultados",
+    title: "Organização e resultados",
+    description: "Projetos, metas e oportunidades reunidos em uma visão.",
+  },
+  {
+    categoryId: "business",
+    src: "../assets/previews/opportunity-pipeline.svg",
+    alt: "Prévia conceitual de um pipeline de projetos e oportunidades",
+    title: "Projetos e oportunidades",
+    description: "Uma visão para acompanhar etapas, projetos e oportunidades.",
   },
 ];
 
@@ -167,8 +304,13 @@ const list = document.getElementById("resource-list");
 const image = document.getElementById("carousel-image");
 const dots = document.getElementById("carousel-dots");
 const progressionRange = document.getElementById("progression-range");
+const checkoutAction = document.getElementById("checkout-action");
+const purchaseCoverFigure = document.getElementById("selected-plan-purchase-cover");
+const purchaseCoverImage = document.getElementById("purchase-cover-image");
+const carouselFrame = document.querySelector("#plan-carousel .preview-frame");
 let selectedPlan = plans[0];
 let activeSlide = 0;
+let dragStartX = null;
 
 function renderProgression() {
   progression.innerHTML = plans.map((plan, index) => {
@@ -194,9 +336,10 @@ function renderProgression() {
 
 function renderPicker() {
   picker.innerHTML = plans.map((plan) => `
-    <button type="button" class="plan-option min-h-44 rounded-xl p-5 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent" data-plan-code="${plan.code}" aria-pressed="${plan.code === selectedPlan.code}" aria-controls="plan-preview">
+    <button type="button" class="plan-option rounded-xl p-4 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent" data-plan-code="${plan.code}" aria-pressed="${plan.code === selectedPlan.code}" aria-controls="plan-preview">
+      <img src="${plan.carouselCover.src}" alt="${plan.carouselCover.alt}" width="960" height="540" loading="lazy" decoding="async" draggable="false" class="mb-4 aspect-video w-full rounded-lg object-cover">
       <span class="flex items-start justify-between gap-3">
-        <span class="text-lg font-bold text-white">${plan.name}</span>
+        <span class="text-lg font-bold text-white">Plano ${plan.name}</span>
         <span class="text-right">
           <span class="block text-2xl font-black leading-none text-white">${plan.count}</span>
           <span class="mt-1 block text-[11px] font-semibold text-slate-400">recursos</span>
@@ -207,7 +350,7 @@ function renderPicker() {
         <span class="block text-xs font-semibold text-white">${plan.billing} · ${plan.duration}</span>
         <span class="mt-1 block text-xs text-slate-400">${plan.price}</span>
       </span>
-      <span class="mt-3 inline-flex min-h-11 items-center text-sm font-bold text-brand-accent">Ver detalhes</span>
+      <span class="mt-3 inline-flex min-h-11 items-center text-sm font-bold text-brand-accent">Ver lista e prévia do produto</span>
     </button>
   `).join("");
 }
@@ -244,20 +387,100 @@ function renderResources() {
 }
 
 function renderCarousel() {
-  const slide = slides[activeSlide];
+  const planSlides = getPlanSlides();
+  const slide = planSlides[activeSlide];
+  const resourceCount = selectedPlan.limits[slide.categoryId];
+  const resourceLabel = resourceCount === 1 ? "recurso" : "recursos";
   image.src = slide.src;
   image.alt = slide.alt;
   document.getElementById("carousel-title").textContent = slide.title;
-  document.getElementById("carousel-description").textContent = slide.description;
-  document.getElementById("carousel-position").textContent = `Imagem ${activeSlide + 1} de ${slides.length}`;
+  document.getElementById("carousel-description").textContent =
+    `${slide.description} O plano ${selectedPlan.name} inclui ${resourceCount} ${resourceLabel} dessa área.`;
+  document.getElementById("carousel-position").textContent = `Imagem ${activeSlide + 1} de ${planSlides.length}`;
   document.getElementById("plan-carousel").setAttribute("aria-label", `Imagens conceituais do plano ${selectedPlan.name}`);
-  dots.innerHTML = slides.map((item, index) => `
-    <button type="button" class="carousel-dot min-h-11 min-w-11 rounded-full border border-brand-border text-xs font-bold text-slate-300 hover:border-brand-accent/60 hover:text-white" data-slide-index="${index}" aria-label="Ver imagem ${index + 1}: ${item.title}" aria-current="${index === activeSlide ? "true" : "false"}">${index + 1}</button>
+  dots.innerHTML = planSlides.map((item, index) => `
+    <button type="button" class="carousel-dot min-h-11 min-w-11 shrink-0 rounded-full border border-brand-border text-xs font-bold text-slate-300 hover:border-brand-accent/60 hover:text-white" data-slide-index="${index}" aria-label="Ver imagem ${index + 1}: ${item.title}" aria-current="${index === activeSlide ? "true" : "false"}">${index + 1}</button>
   `).join("");
 }
 
+function getPlanSlides() {
+  return [
+    selectedPlan.carouselCover,
+    ...slides.filter((item) => item.src !== selectedPlan.carouselCover.src),
+  ];
+}
+
+function renderCheckout() {
+  checkoutAction.replaceChildren();
+
+  if (selectedPlan.checkoutOptions.length === 0) {
+    const message = document.createElement("p");
+    message.className = "text-sm leading-6 text-slate-400";
+    message.textContent = "O Essencial é gratuito e depende de solicitação e aprovação. Não precisa de checkout.";
+    checkoutAction.append(message);
+    return;
+  }
+
+  const options = document.createElement("div");
+  options.className = selectedPlan.checkoutOptions.length > 1
+    ? "grid gap-4 md:grid-cols-2"
+    : "grid max-w-xl";
+
+  selectedPlan.checkoutOptions.forEach((option) => {
+    const card = document.createElement("article");
+    card.className = "rounded-xl border border-brand-border bg-brand-surface/60 p-5";
+
+    const label = document.createElement("p");
+    label.className = "text-sm font-bold text-brand-accent";
+    label.textContent = option.label;
+
+    const price = document.createElement("p");
+    price.className = "mt-2 text-2xl font-extrabold text-white";
+    price.textContent = option.price;
+
+    const detail = document.createElement("p");
+    detail.className = "mt-1 text-sm leading-5 text-brand-muted";
+    detail.textContent = option.detail;
+
+    let action;
+    if (option.checkoutUrl) {
+      const link = document.createElement("a");
+      link.href = option.checkoutUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.className = "mt-4 inline-flex min-h-11 items-center justify-center rounded-lg bg-gradient-to-r from-brand-primary to-purple-700 px-5 py-2.5 text-sm font-bold text-white transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent";
+      link.textContent = option.action;
+      action = link;
+    } else {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.disabled = true;
+      button.className = "mt-4 inline-flex min-h-11 cursor-not-allowed items-center justify-center rounded-lg border border-brand-border px-5 py-2.5 text-sm font-bold text-brand-muted";
+      button.textContent = "Checkout em configuração";
+      button.setAttribute("aria-label", `${option.action}: indisponível até a publicação da área de membros`);
+      action = button;
+    }
+
+    card.append(label, price, detail, action);
+    options.append(card);
+  });
+
+  const message = document.createElement("p");
+  message.className = "mt-4 text-sm leading-6 text-brand-muted";
+  message.textContent = selectedPlan.checkoutOptions.some((option) => option.checkoutUrl)
+    ? "As opções de compra disponíveis para este plano estão conectadas. Os checkouts dos outros planos serão liberados quando as ofertas forem cadastradas e a área de membros estiver publicada."
+    : "Os checkouts da Bilion serão liberados quando as ofertas forem cadastradas e a área de membros estiver publicada.";
+  checkoutAction.append(options, message);
+}
+
 function renderPlan() {
-  document.getElementById("selected-plan-name").textContent = selectedPlan.name;
+  purchaseCoverFigure.hidden = !selectedPlan.purchaseCover;
+  if (selectedPlan.purchaseCover) {
+    purchaseCoverImage.src = selectedPlan.purchaseCover.src;
+    purchaseCoverImage.alt = selectedPlan.purchaseCover.alt;
+  }
+
+  document.getElementById("selected-plan-name").textContent = `Plano ${selectedPlan.name}`;
   document.getElementById("selected-plan-summary").textContent = selectedPlan.summary;
   document.getElementById("selected-plan-term").textContent = `${selectedPlan.billing} · ${selectedPlan.duration}`;
   document.getElementById("selected-plan-price").textContent = selectedPlan.price;
@@ -265,6 +488,7 @@ function renderPlan() {
   renderPicker();
   renderResources();
   renderCarousel();
+  renderCheckout();
 }
 
 picker.addEventListener("click", (event) => {
@@ -276,18 +500,26 @@ picker.addEventListener("click", (event) => {
     throw new Error(`Plano não encontrado no catálogo: ${button.dataset.planCode}`);
   }
 
-  selectedPlan = nextPlan;
-  activeSlide = 0;
-  renderPlan();
+  // Mapear o código para o parâmetro da página detalhe.html
+  const planMap = {
+    'free': 'essencial',
+    'six_months': 'pro',
+    'one_year': 'max',
+    'lifetime': 'infinity'
+  };
+  const target = planMap[nextPlan.code] || 'pro';
+  window.location.href = `detalhe.html?plano=${target}`;
 });
 
 document.getElementById("carousel-prev").addEventListener("click", () => {
-  activeSlide = (activeSlide - 1 + slides.length) % slides.length;
+  const slideCount = getPlanSlides().length;
+  activeSlide = (activeSlide - 1 + slideCount) % slideCount;
   renderCarousel();
 });
 
 document.getElementById("carousel-next").addEventListener("click", () => {
-  activeSlide = (activeSlide + 1) % slides.length;
+  const slideCount = getPlanSlides().length;
+  activeSlide = (activeSlide + 1) % slideCount;
   renderCarousel();
 });
 
@@ -297,6 +529,28 @@ dots.addEventListener("click", (event) => {
 
   activeSlide = Number(button.dataset.slideIndex);
   renderCarousel();
+});
+
+carouselFrame.addEventListener("pointerdown", (event) => {
+  if (event.button !== 0 || event.target.closest("button")) return;
+  dragStartX = event.clientX;
+  carouselFrame.setPointerCapture(event.pointerId);
+});
+
+carouselFrame.addEventListener("pointerup", (event) => {
+  if (dragStartX === null) return;
+
+  const distance = event.clientX - dragStartX;
+  dragStartX = null;
+  if (Math.abs(distance) < 40) return;
+
+  const slideCount = getPlanSlides().length;
+  activeSlide = (activeSlide + (distance < 0 ? 1 : -1) + slideCount) % slideCount;
+  renderCarousel();
+});
+
+carouselFrame.addEventListener("pointercancel", () => {
+  dragStartX = null;
 });
 
 renderProgression();

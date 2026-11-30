@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel do Administrador | Mouras-World</title>
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        colors: { brand: {
+          dark: '#0A0612', card: '#120B1E', surface: '#1A1030', border: '#241A3A',
+          primary: '#7C3AED', primaryHover: '#5B21B6', accent: '#C084FC', accentGlow: '#A855F7'
+        }},
+        fontFamily: { sans: ['Inter','system-ui','sans-serif'], display: ['Syne','Inter','sans-serif'] }
+      }}
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { background-color:#0A0612; color:#F1F0F5; font-family:'Inter',sans-serif; overflow-x:hidden; }
+    h1,h2,h3,h4,.font-display { font-family:'Syne','Inter',sans-serif; }
+    .brand-gradient-text { background:linear-gradient(135deg,#A855F7 0%,#7C3AED 50%,#5B21B6 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .glass-card { background:rgba(18,11,30,0.75); backdrop-filter:blur(12px); border:1px solid rgba(124,58,237,0.2); }
+    .glass-card-hover:hover { border-color:rgba(168,85,247,0.5); transform:translateY(-3px); transition:all .25s ease; }
+    @keyframes float { 0%,100%{ transform:translateY(0) } 50%{ transform:translateY(-14px) } }
+    .float { animation:float 6s ease-in-out infinite; }
+  </style>
+</head>
+<body class="selection:bg-purple-500 selection:text-white">
+
+  <!-- RIBBON ADMIN -->
+  <div class="bg-gradient-to-r from-amber-600 to-amber-500 text-black text-[11px] font-bold text-center py-1.5 px-4">
+    🔑 PAINEL DO ADMINISTRADOR — Acesso total de proprietário · Mouras-World
+  </div>
+
+  <!-- TOP APP BAR -->
+  <header class="sticky top-0 z-50 glass-card border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-2.5 group shrink-0">
+        <img src="../assets/logo.png" alt="Mouras-World" class="w-9 h-9 object-contain group-hover:scale-105 transition-transform duration-300">
+        <div class="leading-none">
+          <span class="text-sm font-black tracking-wide text-white">MOURAS<span class="text-brand-primary">-WORLD</span></span>
+          <span class="text-[8px] uppercase tracking-[0.2em] text-amber-400 block font-semibold mt-0.5">Admin · Gabriel Moura</span>
+        </div>
+      </a>
+      <div class="flex items-center gap-3">
+        <span class="hidden sm:inline px-3 py-1 rounded-full text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40">👑 Proprietário</span>
+        <a href="../conta/index.html" class="flex items-center gap-2 group" title="Minha Conta">
+          <div class="w-9 h-9 rounded-full bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center font-black text-black text-sm group-hover:scale-105 transition">G</div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex gap-8">
+
+    <!-- SIDEBAR ADMIN -->
+    <aside class="hidden lg:block w-56 shrink-0">
+      <nav class="glass-card rounded-2xl p-3 sticky top-24 space-y-1 text-sm">
+        <a href="#dashboard" class="flex items-center gap-3 px-3 py-2.5 rounded-xl bg-amber-500/20 text-white font-semibold"><span>📊</span> Dashboard</a>
+        <a href="#usuarios" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:bg-brand-surface transition"><span>👥</span> Usuários</a>
+        <a href="#conteudo" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:bg-brand-surface transition"><span>📚</span> Conteúdo</a>
+        <a href="#planos" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:bg-brand-surface transition"><span>💎</span> Planos</a>
+        <a href="#parcerias" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:bg-brand-surface transition"><span>🤝</span> Parcerias</a>
+        <a href="#areas" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:bg-brand-surface transition"><span>🗺️</span> Todas as áreas</a>
+        <a href="../index.html" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:bg-brand-surface transition"><span>🌐</span> Voltar ao site</a>
+      </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="flex-1 min-w-0 space-y-8">
+
+      <!-- DASHBOARD / WELCOME -->
+      <div id="dashboard" class="relative overflow-hidden glass-card rounded-2xl p-6 sm:p-8 border-amber-500/30">
+        <img src="../assets/logo.png" alt="" class="absolute -right-6 -top-6 w-40 h-40 object-contain opacity-10 float pointer-events-none">
+        <div class="relative z-10">
+          <h1 class="text-2xl sm:text-3xl font-black text-white">Painel do Dono 👑</h1>
+          <p class="text-slate-400 mt-1 text-sm">Bem-vindo, Gabriel. Você tem acesso total a todas as áreas do Mouras-World.</p>
+        </div>
+      </div>
+
+      <!-- STAT TILES -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="glass-card rounded-2xl p-5"><div class="text-3xl font-black brand-gradient-text">0</div><div class="text-xs text-slate-400 mt-1">Membros cadastrados</div></div>
+        <div class="glass-card rounded-2xl p-5"><div class="text-3xl font-black text-white">0</div><div class="text-xs text-slate-400 mt-1">Cursos publicados</div></div>
+        <div class="glass-card rounded-2xl p-5"><div class="text-3xl font-black text-brand-accent">0</div><div class="text-xs text-slate-400 mt-1">Parcerias ativas</div></div>
+        <div class="glass-card rounded-2xl p-5"><div class="text-3xl font-black brand-gradient-text">R$ 0</div><div class="text-xs text-slate-400 mt-1">Receita total</div></div>
+      </div>
+      <p class="text-[11px] text-slate-500 -mt-4">Em desenvolvimento — os números acima começam zerados e serão conectados a um banco de dados depois.</p>
+
+      <!-- USUÁRIOS -->
+      <div id="usuarios" class="glass-card rounded-2xl p-6">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-xl font-black text-white">👥 Usuários</h2>
+          <button class="px-3 py-1.5 rounded-lg text-xs font-bold bg-brand-primary text-white hover:bg-brand-primaryHover transition">+ Novo usuário</button>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm">
+            <thead>
+              <tr class="text-left text-slate-400 border-b border-brand-border">
+                <th class="py-2 pr-4 font-semibold">Nome</th>
+                <th class="py-2 pr-4 font-semibold">E-mail</th>
+                <th class="py-2 pr-4 font-semibold">Nível</th>
+                <th class="py-2 font-semibold">Ações</th>
+              </tr>
+            </thead>
+            <tbody id="users-table">
+              <tr><td colspan="4" class="py-6 text-center text-slate-500 text-xs">Nenhum usuário cadastrado ainda. Os dados aparecerão aqui quando o banco for conectado.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- CONTEÚDO -->
+      <div id="conteudo" class="glass-card rounded-2xl p-6">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-xl font-black text-white">📚 Conteúdo</h2>
+          <a href="../criar/index.html" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-brand-primary text-white hover:bg-brand-primaryHover transition">+ Publicar conteúdo</a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <a href="../criar/index.html" class="glass-card glass-card-hover rounded-xl p-5 border-brand-primary/30">
+            <div class="text-2xl mb-2">🎓</div><div class="font-bold text-white">Criar curso</div><div class="text-xs text-slate-400 mt-1">Monte módulos e aulas</div>
+          </a>
+          <a href="../academy/index.html" class="glass-card glass-card-hover rounded-xl p-5 border-brand-primary/30">
+            <div class="text-2xl mb-2">🧭</div><div class="font-bold text-white">Gerenciar Academy</div><div class="text-xs text-slate-400 mt-1">Ver trilhas publicadas</div>
+          </a>
+          <a href="../comunidade/index.html" class="glass-card glass-card-hover rounded-xl p-5 border-brand-primary/30">
+            <div class="text-2xl mb-2">💬</div><div class="font-bold text-white">Moderar comunidade</div><div class="text-xs text-slate-400 mt-1">Posts e membros</div>
+          </a>
+        </div>
+      </div>
+
+      <!-- PLANOS -->
+      <div id="planos" class="glass-card rounded-2xl p-6">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-xl font-black text-white">💎 Planos</h2>
+          <a href="../planos/index.html" class="text-xs font-bold text-brand-accent hover:text-white transition">Editar planos →</a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="rounded-xl p-4 bg-brand-surface/50 border border-emerald-500/30">
+            <div class="font-bold text-white">Essencial</div><div class="text-2xl font-black text-emerald-300 my-1">R$ 0</div><div class="text-[11px] text-slate-400">Grátis vitalício</div>
+          </div>
+          <div class="rounded-xl p-4 bg-brand-surface/50 border border-brand-border">
+            <div class="font-bold text-white">Pro</div><div class="text-2xl font-black text-white my-1">R$ 39,90</div><div class="text-[11px] text-slate-400">6 meses</div>
+          </div>
+          <div class="rounded-xl p-4 bg-brand-surface/50 border border-brand-primary/40">
+            <div class="font-bold text-white">Max</div><div class="text-2xl font-black text-brand-accent my-1">R$ 59,90</div><div class="text-[11px] text-slate-400">1 ano</div>
+          </div>
+          <div class="rounded-xl p-4 bg-brand-surface/50 border border-brand-border">
+            <div class="font-bold text-white">Infinity</div><div class="text-2xl font-black text-white my-1">R$ 1.497</div><div class="text-[11px] text-slate-400">Vitalício</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PARCERIAS -->
+      <div id="parcerias" class="glass-card rounded-2xl p-6">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-xl font-black text-white">🤝 Parcerias 2027</h2>
+          <a href="../parcerias/index.html" class="text-xs font-bold text-brand-accent hover:text-white transition">Ver página →</a>
+        </div>
+        <p class="text-sm text-slate-400">Empresas e pessoas aguardando a finalização do Mouras-World para firmar parcerias em 2027. As parcerias cadastradas aparecerão aqui.</p>
+        <div class="mt-4 rounded-xl p-4 bg-brand-surface/50 border border-brand-border text-center text-xs text-slate-500">
+          Nenhuma parceria cadastrada ainda.
+        </div>
+      </div>
+
+      <!-- TODAS AS ÁREAS (ACESSO TOTAL) -->
+      <div id="areas" class="glass-card rounded-2xl p-6">
+        <h2 class="text-xl font-black text-white mb-1">🗺️ Acesso Total — Todas as áreas</h2>
+        <p class="text-sm text-slate-400 mb-4">Como dono, você entra em qualquer área diretamente.</p>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          <a href="../comunidade/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">💬</div><div class="font-bold text-white text-sm">Comunidade</div></a>
+          <a href="../academy/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">🎓</div><div class="font-bold text-white text-sm">Academy</div></a>
+          <a href="../aprender/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">🤖</div><div class="font-bold text-white text-sm">Aprender</div></a>
+          <a href="../criar/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">✦</div><div class="font-bold text-white text-sm">Criar</div></a>
+          <a href="../laboratorio/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">🔬</div><div class="font-bold text-white text-sm">Laboratório</div></a>
+          <a href="../ia/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">🧠</div><div class="font-bold text-white text-sm">Moura.ai</div></a>
+          <a href="../mercado/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">🛍️</div><div class="font-bold text-white text-sm">Mercado</div></a>
+          <a href="../talentos/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">🧑🚀</div><div class="font-bold text-white text-sm">Talentos</div></a>
+          <a href="../conectores/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">🔌</div><div class="font-bold text-white text-sm">Conectores</div></a>
+          <a href="../assista/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">▶️</div><div class="font-bold text-white text-sm">Assista</div></a>
+          <a href="../planos/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">💎</div><div class="font-bold text-white text-sm">Planos</div></a>
+          <a href="../portal/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">📊</div><div class="font-bold text-white text-sm">Portal</div></a>
+          <a href="../parcerias/index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">🤝</div><div class="font-bold text-white text-sm">Parcerias</div></a>
+          <a href="../termos.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">📜</div><div class="font-bold text-white text-sm">Termos</div></a>
+          <a href="../tudo.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">🗂️</div><div class="font-bold text-white text-sm">Central completa</div></a>
+          <a href="../index.html" class="glass-card glass-card-hover rounded-xl p-4"><div class="text-2xl mb-1">🌐</div><div class="font-bold text-white text-sm">Site principal</div></a>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-brand-dark border-t border-brand-border py-8 text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <span>Painel do Administrador · Mouras-World · Gabriel Moura</span>
+      <a href="../index.html" class="hover:text-white transition">← Voltar ao site</a>
+    </div>
+  </footer>
+
+</body>
+</html>

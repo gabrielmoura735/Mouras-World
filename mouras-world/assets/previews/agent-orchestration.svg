@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="background" x1="70" y1="20" x2="890" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1030"/>
+      <stop offset="1" stop-color="#0A0612"/>
+    </linearGradient>
+    <linearGradient id="node" x1="144" y1="255" x2="318" y2="372" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#4B2472"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="28" fill="url(#background)"/>
+  <rect x="58" y="46" width="844" height="448" rx="22" fill="#10091C" stroke="#392654"/>
+  <path d="M58 104h844" stroke="#392654"/>
+  <circle cx="88" cy="75" r="6" fill="#A855F7"/>
+  <circle cx="108" cy="75" r="6" fill="#5B21B6"/>
+  <circle cx="128" cy="75" r="6" fill="#33264A"/>
+  <text x="164" y="81" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">AGENTES E REVISÃO HUMANA</text>
+  <text x="88" y="151" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">Uma sequência com pontos de controle</text>
+  <text x="88" y="178" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="13">Exemplo visual de etapas que ainda estão em desenvolvimento.</text>
+  <rect x="88" y="222" width="182" height="126" rx="16" fill="url(#node)" stroke="#A855F7"/>
+  <rect x="389" y="222" width="182" height="126" rx="16" fill="#171025" stroke="#7C3AED"/>
+  <rect x="690" y="222" width="182" height="126" rx="16" fill="#171025" stroke="#A855F7"/>
+  <path d="M270 285h119m182 0h119" stroke="#C084FC" stroke-width="3" stroke-dasharray="8 8"/>
+  <path d="m378 277 11 8-11 8m290-16 11 8-11 8" stroke="#C084FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="121" cy="258" r="12" fill="#E9D5FF"/>
+  <circle cx="422" cy="258" r="12" fill="#A855F7"/>
+  <circle cx="723" cy="258" r="12" fill="#C084FC"/>
+  <text x="112" y="302" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Receber tarefa</text>
+  <text x="112" y="326" fill="#D9D3E5" font-family="Inter,Arial,sans-serif" font-size="12">Etapa inicial</text>
+  <text x="413" y="302" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Agente de apoio</text>
+  <text x="413" y="326" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="12">Etapa automatizada</text>
+  <text x="714" y="302" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Revisão humana</text>
+  <text x="714" y="326" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="12">Conferir antes de concluir</text>
+  <rect x="88" y="430" width="784" height="32" rx="10" fill="#241A3A"/>
+  <text x="110" y="451" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">ILUSTRAÇÃO CONCEITUAL · NÃO É UMA TELA FUNCIONAL</text>
+</svg>

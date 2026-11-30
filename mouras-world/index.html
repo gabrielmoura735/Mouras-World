@@ -3,10 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <base href="/mouras-world/">
-  <title>Mouras-World</title>
+    <title>Mouras-World</title>
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="assets/logo.png">
+  <meta property="og:title" content="Mouras-World">
+  <meta property="og:description" content="Plataforma completa com IA, comunidade, cursos e marketplace para pequenos negócios">
   <!-- Tailwind CSS CDN — paleta roxa oficial (identidade/design-guide.md) -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -95,85 +98,76 @@
 
   <!-- CABEÇALHO / NAVBAR -->
   <header class="sticky top-0 z-50 glass-card border-b border-brand-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
 
       <!-- LOGO OFICIAL: PLANETA MOURAS-WORLD -->
-      <a href="#" class="flex items-center gap-2.5 group shrink-0">
-        <img src="assets/logo.png" alt="Mouras-World" class="w-9 h-9 rounded-lg object-contain bg-brand-primary/10 group-hover:scale-105 transition-transform duration-300">
+      <a href="#" class="flex items-center gap-3 group shrink-0">
+        <img src="assets/logo.png" alt="Mouras-World" class="w-10 h-10 object-contain group-hover:scale-105 transition-transform duration-300">
         <div class="leading-none">
           <span class="text-sm font-black tracking-wide text-white">
             MOURAS<span class="text-brand-primary">-WORLD</span>
           </span>
-          <span class="text-[8px] uppercase tracking-[0.2em] text-brand-accent block font-semibold mt-0.5">Web & Software House</span>
+          <span class="text-[9px] uppercase tracking-[0.2em] text-brand-accent block font-semibold mt-1">PLATAFORMA EM CONSTRUÇÃO</span>
         </div>
       </a>
 
       <!-- MENU DESKTOP -->
-      <nav class="hidden lg:flex items-center gap-5 text-[13px] font-medium text-slate-300">
+      <nav class="hidden lg:flex items-center gap-6 text-[13px] font-medium text-slate-300">
         <a href="comunidade/index.html" class="text-brand-accent font-semibold hover:text-purple-300 transition">✦ Comunidade</a>
         <a href="academy/index.html" class="hover:text-brand-primary transition">Academy</a>
         <a href="criar/index.html" class="hover:text-brand-primary transition">Criar</a>
         <a href="laboratorio/index.html" class="hover:text-brand-primary transition">Laboratório</a>
         <a href="ia/index.html" class="hover:text-brand-primary transition">Moura.ai</a>
+        <a href="afiliados/index.html" class="hover:text-brand-accent transition">Afiliados</a>
+        <a href="criador/index.html" class="hover:text-brand-accent transition">Criador</a>
+        <a href="youtube/index.html" class="hover:text-brand-accent transition">YouTube</a>
         <a href="planos/index.html" class="hover:text-brand-primary transition">Planos</a>
         <a href="portal/index.html" class="hover:text-brand-accent transition">Portal</a>
       </nav>
 
-      <!-- BOTÃO DE AÇÃO RÁPIDA -->
-      <div class="hidden sm:flex items-center shrink-0">
-        <a href="#contato-rapido" class="px-4 py-2 rounded-lg font-bold text-[13px] bg-gradient-to-r from-brand-primary to-purple-700 text-white hover:from-purple-500 hover:to-brand-primary transition-all duration-300 shadow-md hover:shadow-purple-500/20 flex items-center gap-1.5">
-          <span>Iniciar Projeto</span>
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+      <!-- AÇÕES: JÁ SOU MEMBRO + CRIAR CONTA -->
+      <div class="flex items-center gap-4 shrink-0">
+        <a href="conta/index.html" class="text-xs sm:text-sm font-semibold text-slate-300 hover:text-white transition">
+          Já sou membro
+        </a>
+        <a href="conta/index.html" class="px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-[#7C3AED] hover:bg-[#6D28D9] text-white transition-all duration-300 shadow-lg shadow-purple-900/40 hover:scale-105">
+          Criar conta
         </a>
       </div>
     </div>
   </header>
 
-  <!-- HERO SECTION -->
-  <section class="relative pt-16 pb-24 overflow-hidden">
-    <div class="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(124,58,237,0.18),rgba(255,255,255,0))]"></div>
+  <!-- HERO SECTION (REFERÊNCIA OFICIAL MOURAS-WORLD) -->
+  <section class="relative pt-20 pb-24 overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(124,58,237,0.22),rgba(255,255,255,0))]"></div>
     <div class="absolute -top-32 -right-32 w-96 h-96 bg-brand-accentGlow/10 rounded-full blur-3xl pointer-events-none"></div>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
 
-      <!-- LOGO PLANETA EM DESTAQUE -->
-      <div class="flex justify-center mb-6">
-        <div class="relative">
-          <div class="absolute inset-0 bg-brand-accentGlow/30 rounded-full blur-3xl scale-110"></div>
-          <img src="assets/logo.png" alt="Mouras-World" class="relative w-24 h-24 sm:w-28 sm:h-28 rounded-3xl object-cover shadow-2xl shadow-brand-primary/40">
-        </div>
+      <!-- PÍLULA: Aprender · construir · vender -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-card/90 border border-brand-primary/40 text-xs font-semibold text-brand-accent mb-8 shadow-sm">
+        <span>Aprender · construir · vender</span>
       </div>
 
-      <!-- SELO DE QUALIDADE -->
-      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-card border border-brand-primary/40 text-xs font-semibold text-brand-accent mb-8 badge-glow">
-        <span class="w-2 h-2 rounded-full bg-brand-primary animate-ping"></span>
-        Engenharia Digital & Tecnologia de Alto Padrão
-      </div>
-
-      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white max-w-4xl mx-auto leading-tight sm:leading-none mb-6">
-        Construímos <span class="brand-gradient-text">Sites de Elite</span> e <span class="accent-gradient-text">Plataformas SaaS</span> que Geram Lucro Real.
+      <!-- HEADLINE OFICIAL -->
+      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white max-w-4xl mx-auto leading-[1.12] mb-6">
+        Uma plataforma para transformar conhecimento em <span class="bg-gradient-to-r from-purple-300 via-brand-accent to-purple-400 bg-clip-text text-transparent">prática e oportunidade.</span>
       </h1>
 
-      <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
-        A <strong>Mouras-World</strong> transforma a presença digital do seu negócio com sites ultra-rápidos, automações seguras e monitoramento inteligente 24/7.
+      <!-- SUBHEADLINE OFICIAL -->
+      <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+        Cursos práticos de IA, comunidade e ferramentas para organizar produtos, vendas e automações — construídos com transparência e por etapas.
       </p>
 
-      <!-- BOTÕES CTA -->
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
-        <a href="#solucoes" class="w-full sm:w-auto px-8 py-4 rounded-xl font-extrabold text-base bg-gradient-to-r from-brand-primary via-purple-500 to-purple-700 text-white hover:opacity-95 shadow-xl hover:shadow-brand-primary/30 transition-all flex items-center justify-center gap-3">
-          <span>Ver Demonstrações Ao Vivo</span>
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+      <!-- BOTÕES CTA OFICIAIS -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+        <a href="conta/index.html" class="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-sm sm:text-base bg-[#7C3AED] hover:bg-[#6D28D9] text-white shadow-xl shadow-purple-900/50 hover:scale-105 transition-all flex items-center justify-center gap-2">
+          <span>Criar minha conta</span>
         </a>
-        <a href="../Status/index.html" class="w-full sm:w-auto px-8 py-4 rounded-xl font-extrabold text-base bg-gradient-to-r from-brand-accentGlow to-purple-600 text-white hover:opacity-95 shadow-xl hover:shadow-brand-accentGlow/30 transition-all flex items-center justify-center gap-2">
-          <span>🎯 Caçador de Empresas com IA</span>
-        </a>
-        <a href="#contato-rapido" class="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-base bg-brand-card border border-brand-border text-white hover:border-brand-accent/50 hover:text-brand-accent transition-all flex items-center justify-center gap-2">
-          <span>Quero um site ou Google</span>
+        <a href="planos/index.html" class="w-full sm:w-auto px-8 py-4 rounded-xl font-semibold text-sm sm:text-base bg-brand-card/60 border border-white/15 text-white hover:border-brand-accent/50 hover:text-brand-accent transition-all flex items-center justify-center gap-2">
+          <span>Conhecer a proposta</span>
         </a>
       </div>
-      <a href="#recrutamento" class="mb-14 inline-flex min-h-11 items-center text-sm font-semibold text-brand-accent underline-offset-4 hover:text-white hover:underline">
-        Venha trabalhar comigo
-      </a>
 
       <!-- MÉTRICAS DE CONFIANÇA -->
       <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto pt-8 border-t border-brand-border/60">
@@ -298,7 +292,7 @@
             </div>
           </div>
           <div class="flex flex-col gap-2">
-            <a href="../Status/index.html" class="w-full py-3 px-4 rounded-xl font-extrabold text-sm bg-gradient-to-r from-brand-accent to-purple-600 text-white hover:opacity-95 transition flex items-center justify-center gap-2">
+            <a href="laboratorio/index.html#status" class="w-full py-3 px-4 rounded-xl font-extrabold text-sm bg-gradient-to-r from-brand-accent to-purple-600 text-white hover:opacity-95 transition flex items-center justify-center gap-2">
               <span>🎯 Abrir Caçador B2B com IA (Status)</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
@@ -376,19 +370,27 @@
           <p class="text-sm text-slate-400 leading-relaxed">Essencial grátis com 12 recursos; Pro, Max e Infinity ampliam o acesso.</p>
           <span class="text-brand-accent text-sm font-semibold mt-3 inline-block">Ver planos →</span>
         </a>
+        <a href="parcerias/index.html" class="glass-card rounded-2xl p-6 glass-card-hover block">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-accent/20 to-brand-primary/20 flex items-center justify-center mb-4 text-2xl">🤝</div>
+          <h3 class="text-lg font-bold text-white mb-2">Parcerias <span class="text-brand-accent">2027</span></h3>
+          <p class="text-xs text-slate-400">Em breve parcerias com empresas e pessoas que já estão aguardando a finalização do Mouras-World.</p>
+        </a>
         <a href="talentos/index.html" class="glass-card rounded-2xl p-6 glass-card-hover block">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-accent/20 to-brand-primary/20 flex items-center justify-center mb-3 text-xl">🎯</div>
           <div class="text-3xl mb-3">🚀</div>
           <h4 class="text-lg font-bold text-white mb-1">Talentos</h4>
           <p class="text-sm text-slate-400 leading-relaxed">Faça parte do time. Esquadrões em formação, colaboração por nível.</p>
           <span class="text-brand-accent text-sm font-semibold mt-3 inline-block">Participar →</span>
         </a>
         <a href="portal/index.html" class="glass-card rounded-2xl p-6 glass-card-hover block">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-accent/20 to-brand-primary/20 flex items-center justify-center mb-3 text-xl">📊</div>
           <div class="text-3xl mb-3">📊</div>
           <h4 class="text-lg font-bold text-white mb-1">Portal do Membro</h4>
           <p class="text-sm text-slate-400 leading-relaxed">Sua área: tudo num lugar só — criar, planos, links, trilhas e suas IAs. (Prévia)</p>
           <span class="text-brand-accent text-sm font-semibold mt-3 inline-block">Espiar →</span>
         </a>
         <a href="criar/index.html" class="glass-card rounded-2xl p-6 glass-card-hover block border-brand-primary/40">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-accent/20 to-brand-primary/20 flex items-center justify-center mb-3 text-xl">🛠️</div>
           <div class="text-3xl mb-3">✦</div>
           <h4 class="text-lg font-bold text-white mb-1">Estúdio do Membro</h4>
           <p class="text-sm text-slate-400 leading-relaxed">Crie seus cursos, vídeos e módulos de graça — customizados do seu jeito.</p>
@@ -401,6 +403,7 @@
           <span class="text-brand-accent text-sm font-semibold mt-3 inline-block">Ajudar →</span>
         </a>
         <a href="assista/index.html" class="glass-card rounded-2xl p-6 glass-card-hover block">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-accent/20 to-brand-primary/20 flex items-center justify-center mb-3 text-xl">📺</div>
           <div class="text-3xl mb-3">▶️</div>
           <h4 class="text-lg font-bold text-white mb-1">Como funciona</h4>
           <p class="text-sm text-slate-400 leading-relaxed">Um explicador de 1 minuto: entenda tudo que o site e os cursos oferecem.</p>
@@ -413,17 +416,79 @@
           <span class="text-brand-accent text-sm font-semibold mt-3 inline-block">Aprender →</span>
         </a>
         <a href="conectores/index.html" class="glass-card rounded-2xl p-6 glass-card-hover block">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-accent/20 to-brand-primary/20 flex items-center justify-center mb-3 text-xl">🔗</div>
           <div class="text-3xl mb-3">🔌</div>
           <h4 class="text-lg font-bold text-white mb-1">Conectores</h4>
           <p class="text-sm text-slate-400 leading-relaxed">Plugue Instagram, WhatsApp, TikTok e mais. Cole a API e deixe os bots venderem por você.</p>
           <span class="text-brand-accent text-sm font-semibold mt-3 inline-block">Conectar →</span>
         </a>
         <a href="mercado/index.html" class="glass-card rounded-2xl p-6 glass-card-hover block">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-accent/20 to-brand-primary/20 flex items-center justify-center mb-3 text-xl">🛒</div>
           <div class="text-3xl mb-3">🛍️</div>
           <h4 class="text-lg font-bold text-white mb-1">Mercado & Afiliação</h4>
           <p class="text-sm text-slate-400 leading-relaxed">Afilie qualquer loja, gere vídeos por IA e venda direto das suas redes.</p>
           <span class="text-brand-accent text-sm font-semibold mt-3 inline-block">Vender →</span>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO: MOURAS AI E BOTS (com imagens reais) -->
+  <section id="bots" class="py-20 bg-brand-dark border-t border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs uppercase tracking-widest text-brand-accent font-bold mb-2">Inteligência Artificial</h2>
+        <h3 class="text-3xl sm:text-4xl font-black text-white">
+          Conheça os <span class="brand-gradient-text">Agentes da Moura.ai</span>
+        </h3>
+        <p class="text-slate-400 mt-4 text-base">Cada agente tem um papel dentro do ecossistema Mouras-World.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- BOT TUTOR -->
+        <a href="ia/index.html#bot-tutor" class="glass-card rounded-2xl p-6 glass-card-hover block flex flex-col items-center">
+          <div class="w-16 h-16 rounded-2xl overflow-hidden mb-4 border border-brand-primary/30 shadow-[0_0_20px_rgba(124,58,237,0.15)]">
+            <img src="assets/bots/bot-tutor.png" alt="Bot Tutor" class="w-full h-full object-cover">
+          </div>
+          <h4 class="text-lg font-bold text-white mb-1">Bot Tutor</h4>
+          <p class="text-sm text-slate-300 text-center leading-relaxed">
+            Te guia no aprendizado de IA passo a passo, do iniciante ao intermediário.
+          </p>
+        </a>
+
+        <!-- BOT CRIADOR -->
+        <a href="ia/index.html#bot-criador" class="glass-card rounded-2xl p-6 glass-card-hover block flex flex-col items-center">
+          <div class="w-16 h-16 rounded-2xl overflow-hidden mb-4 border border-brand-primary/30 shadow-[0_0_20px_rgba(124,58,237,0.15)]">
+            <img src="assets/bots/bot-criador.png" alt="Bot Criador" class="w-full h-full object-cover">
+          </div>
+          <h4 class="text-lg font-bold text-white mb-1">Bot Criador</h4>
+          <p class="text-sm text-slate-300 text-center leading-relaxed">
+            Cria cursos, vídeos e módulos customizados do seu jeito.
+          </p>
+        </a>
+
+        <!-- BOT PROFESSOR -->
+        <a href="ia/index.html#bot-professor" class="glass-card rounded-2xl p-6 glass-card-hover block flex flex-col items-center">
+          <div class="w-16 h-16 rounded-2xl overflow-hidden mb-4 border border-brand-primary/30 shadow-[0_0_20px_rgba(124,58,237,0.15)]">
+            <img src="assets/bots/bot-professor.png" alt="Bot Professor" class="w-full h-full object-cover">
+          </div>
+          <h4 class="text-lg font-bold text-white mb-1">Bot Professor</h4>
+          <p class="text-sm text-slate-300 text-center leading-relaxed">
+            Aulas técnicas e revisões de código para quem quer ir mais fundo.
+          </p>
+        </a>
+
+        <!-- BOT BASE -->
+        <a href="ia/index.html#bot-base" class="glass-card rounded-2xl p-6 glass-card-hover block flex flex-col items-center">
+          <div class="w-16 h-16 rounded-2xl overflow-hidden mb-4 border border-brand-primary/30 shadow-[0_0_20px_rgba(124,58,237,0.15)]">
+            <img src="assets/bots/bot-base.png" alt="Bot Base" class="w-full h-full object-cover">
+          </div>
+          <h4 class="text-lg font-bold text-white mb-1">Bot Base</h4>
+          <p class="text-sm text-slate-300 text-center leading-relaxed">
+            Atendimento geral e primeiros passos na Mouras-World.
+          </p>
+        </a>
+
       </div>
     </div>
   </section>
@@ -755,6 +820,7 @@
   </div>
 
   <script src="assets/contact-whatsapp.js"></script>
+  <script src="assets/plan-gate.js"></script>
   <script src="assets/anim.js"></script>
 </body>
 </html>

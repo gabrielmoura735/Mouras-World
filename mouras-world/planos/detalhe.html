@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhes do Plano | Mouras-World</title>
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#0A0612',
+              card: '#120B1E',
+              surface: '#1A1030',
+              border: '#241A3A',
+              primary: '#7C3AED',
+              primaryHover: '#5B21B6',
+              accent: '#C084FC',
+              accentGlow: '#A855F7'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Syne', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    body {
+      background-color: #0A0612;
+      color: #F1F0F5;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Syne', 'Inter', sans-serif;
+    }
+    .glass-card {
+      background: rgba(18, 11, 30, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(124, 58, 237, 0.22);
+    }
+    .carousel-viewport {
+      overflow: hidden;
+      position: relative;
+      user-select: none;
+      touch-action: pan-y;
+      cursor: grab;
+    }
+    .carousel-viewport:active {
+      cursor: grabbing;
+    }
+    .carousel-track {
+      display: flex;
+      transition: transform 0.65s cubic-bezier(0.25, 1, 0.5, 1);
+      width: 100%;
+      height: 100%;
+    }
+    .carousel-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+    .btn-gradient {
+      background: linear-gradient(135deg, #7C3AED 0%, #5B21B6 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      transition: all 0.25s ease;
+      box-shadow: 0 8px 20px -6px rgba(124, 58, 237, 0.5);
+    }
+    .btn-gradient:hover {
+      opacity: 0.95;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px -6px rgba(124, 58, 237, 0.65);
+    }
+    .btn-gradient:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="selection:bg-purple-500 selection:text-white min-h-screen flex flex-col justify-between relative">
+
+  <!-- Glows de Ambientação -->
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-brand-primary/15 blur-[130px] pointer-events-none"></div>
+
+  <!-- NAVBAR COM LOGO OFICIAL -->
+  <header class="glass-card border-b border-brand-border sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="../index.html" class="flex items-center gap-3 group">
+        <img src="../assets/logo.png" alt="Mouras-World" class="w-10 h-10 object-contain group-hover:scale-105 transition-transform">
+        <div class="leading-none">
+          <span class="text-sm font-black tracking-wide text-white">MOURAS<span class="text-brand-primary">-WORLD</span></span>
+          <span class="text-[9px] uppercase tracking-[0.2em] text-brand-accent block font-semibold mt-0.5">Plano Selecionado</span>
+        </div>
+      </a>
+      <a href="../index.html" class="text-xs text-slate-400 hover:text-white transition flex items-center gap-1.5 font-medium px-3.5 py-1.5 rounded-lg bg-brand-surface border border-brand-border">
+        <span>← Início</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-10 relative z-10 w-full flex-1">
+    
+    <!-- Cabeçalho do Plano Selecionado -->
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <div id="planBadge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-primary/20 border border-brand-accent/30 text-brand-accent text-xs font-bold uppercase tracking-wider mb-4">
+        <span class="w-2 h-2 rounded-full bg-brand-accent animate-pulse"></span>
+        <span id="planBadgeText">Plano Selecionado</span>
+      </div>
+      <h1 id="planTitle" class="font-display text-3xl sm:text-5xl font-black text-white mb-3">
+        Plano Pro
+      </h1>
+      <p id="planSubtitle" class="text-slate-300 text-sm sm:text-base font-light">
+        A ferramenta completa para criar, estudar e automatizar projetos com IA.
+      </p>
+    </div>
+
+    <!-- BLOCO PRINCIPAL: CARROSSEL LEVE DESLIZANTE + CARD DO PLANO (LADO A LADO) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+      
+      <!-- COLUNA DA ESQUERDA: CARROSSEL ARRASTÁVEL COM TRANSIÇÃO SUAVE (> para <) -->
+      <div class="lg:col-span-7 glass-card rounded-3xl p-5 sm:p-6 border border-brand-border">
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-accent">O que você vai ter acesso</span>
+            <span id="carouselCounter" class="text-[11px] text-slate-400 font-medium px-2 py-0.5 rounded-full bg-brand-surface border border-brand-border">1 de 6</span>
+          </div>
+          <!-- Controles do Carrossel (< >) -->
+          <div class="flex items-center gap-2">
+            <button id="carouselPrevBtn" type="button" aria-label="Anterior" class="w-9 h-9 rounded-xl bg-brand-surface border border-brand-border text-white hover:border-brand-accent flex items-center justify-center transition active:scale-95">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <button id="carouselNextBtn" type="button" aria-label="Próximo" class="w-9 h-9 rounded-xl bg-brand-surface border border-brand-border text-white hover:border-brand-accent flex items-center justify-center transition active:scale-95">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Área do Viewport do Carrossel (Smooth Glide) -->
+        <div id="carouselWrapper" class="carousel-viewport relative aspect-video rounded-2xl overflow-hidden bg-brand-dark border border-brand-border">
+          <div id="carouselTrack" class="carousel-track">
+            <!-- Slides inseridos dinamicamente via JS correspondendo exatamente às features do plano -->
+          </div>
+        </div>
+
+        <!-- Indicadores de Pontinhos (Dots) e Dica de Navegação -->
+        <div class="flex items-center justify-between mt-4 px-1">
+          <span class="text-[11px] text-slate-500 font-light flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+            Deslize com o mouse ou dedo
+          </span>
+          <div id="carouselDots" class="flex items-center gap-1.5">
+            <!-- Dots gerados via JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- COLUNA DA DIREITA: CARD DE AQUISIÇÃO DO PLANO -->
+      <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-7 border border-brand-accent/40 shadow-xl relative overflow-hidden">
+        <div class="absolute -right-12 -top-12 w-32 h-32 bg-brand-primary/20 rounded-full blur-2xl pointer-events-none"></div>
+        
+        <!-- Capa Oficial do Plano (Card Oficial Roxo) -->
+        <div class="mb-5 overflow-hidden rounded-2xl border border-brand-border bg-brand-dark shadow-lg">
+          <img id="cardPlanPlanetImg" src="../assets/checkout-covers/plan-pro.png" alt="Capa Oficial do Plano" class="w-full h-auto object-cover hover:scale-[1.02] transition-transform duration-300">
+        </div>
+
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-brand-accent block mb-1">Aquisição do Plano</span>
+          <h2 id="cardPlanName" class="font-display text-2xl font-black text-white mb-0.5">Plano Pro</h2>
+          <p id="cardPlanDuration" class="text-xs text-slate-400 mb-5 font-medium">Período de 6 meses · Acesso Imediato</p>
+        </div>
+
+        <!-- Preço em Destaque -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-brand-surface/70 border border-brand-border mb-6">
+          <p class="text-xs text-slate-400 mb-1">Investimento</p>
+          <div class="flex items-baseline gap-2">
+            <span id="cardPriceMain" class="text-3xl sm:text-4xl font-extrabold text-white">R$ 39,90</span>
+            <span id="cardPricePeriod" class="text-xs text-slate-400 font-semibold">/ mês</span>
+          </div>
+          <p id="cardPriceDetail" class="text-xs text-brand-accent font-medium mt-1">6 parcelas ou R$ 239,40 à vista</p>
+        </div>
+
+        <!-- Resumo Rápido -->
+        <ul id="cardQuickHighlights" class="space-y-2 text-xs text-slate-300 mb-6">
+          <!-- Preenchido via JS -->
+        </ul>
+
+        <!-- BOTÕES DE COMPRA / CONTRATAÇÃO (Links dinâmicos - lado direito para melhor visualização) -->
+        <div id="checkoutButtonsContainer" class="space-y-3 pt-6 border-t border-brand-border/30">
+          <!-- Gerado via JavaScript: 2 links para Pro/Max ou 1 link para Essencial/Infinity -->
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- SEÇÃO INFERIOR: INFORMAÇÕES COMPLETAS E O QUE ESTÁ DISPONÍVEL NO PLANO -->
+    <section class="glass-card rounded-3xl p-6 sm:p-10 border border-brand-border">
+      <div class="max-w-3xl mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-accent block mb-2">Tudo Incluso</span>
+        <h3 class="font-display text-2xl sm:text-3xl font-black text-white">
+          Recursos e Vantagens deste Plano
+        </h3>
+        <p class="text-slate-400 text-sm mt-2 font-light">
+          Cada um dos recursos abaixo é uma ferramenta real e ativa que você tem à sua disposição dentro da plataforma.
+        </p>
+      </div>
+
+      <!-- Grid de Recursos e Vantagens -->
+      <div id="planFeaturesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
+        <!-- Itens inseridos via JavaScript -->
+      </div>
+
+      <!-- Linha de Suporte e Calls com Gabriel -->
+      <div class="p-6 rounded-2xl bg-brand-surface/50 border border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h4 class="text-sm font-bold text-white flex items-center gap-2">
+            <span>📞 Suporte & Encontros com o Gabriel</span>
+          </h4>
+          <p id="planCallsInfo" class="text-xs text-slate-400 mt-1">
+            Sessões em grupo aos fins de semana para tirar dúvidas e destravar seus projetos.
+          </p>
+        </div>
+        <div class="shrink-0">
+          <span class="inline-block text-[11px] font-bold px-3 py-1 rounded-full bg-purple-500/10 text-brand-accent border border-brand-accent/20">
+            Acompanhamento Direto
+          </span>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="py-8 border-t border-brand-border text-center text-xs text-slate-500 relative z-10">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <img src="../assets/logo.png" alt="" class="w-6 h-6 object-contain">
+        <span class="text-white font-bold">MOURAS-WORLD</span>
+      </div>
+      <div>© 2026 Mouras-World · Todos os direitos reservados</div>
+      <a href="../index.html" class="hover:text-white transition">← Voltar para a Página Inicial</a>
+    </div>
+  </footer>
+
+  <!-- DADOS E LÓGICA DO CARROSSEL & PLANOS -->
+  <script>
+    (function() {
+      // 1. Dados Completos dos 4 Planos com exatamente 6 itens = 6 slides cada!
+      const PLAN_DATA = {
+        essencial: {
+          code: 'essencial',
+          name: 'Essencial',
+          badge: 'Acesso Livre',
+          title: 'Plano Essencial',
+          subtitle: 'Aprenda, conheça as ferramentas e organize suas primeiras ideias sem custo.',
+          coverImg: '../assets/checkout-covers/plan-essencial.png',
+          priceMain: 'Gratuito',
+          pricePeriod: '',
+          priceDetail: 'Acesso mediante cadastro na plataforma',
+          duration: 'Sem prazo de expiração',
+          slides: [
+            {
+              category: 'Recurso 1 de 12 · Ferramentas de IA',
+              title: 'Espaço Inicial de Ferramentas de IA',
+              desc: 'Acesso direto a modelos de linguagem e ferramentas para experimentar na prática.',
+              img: '../assets/previews/ai-workspace.svg'
+            },
+            {
+              category: 'Recurso 2 de 12 · Prompts',
+              title: 'Biblioteca Básica de Prompts Organizados',
+              desc: 'Coleção de prompts validados para você iniciar criações sem bloqueio criativo.',
+              img: '../assets/previews/prompt-library.svg'
+            },
+            {
+              category: 'Recurso 3 de 12 · Organização',
+              title: 'Organizador Visual de Tarefas & Ideias',
+              desc: 'Estruture o passo a passo dos seus projetos e mantenha suas metas alinhadas.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 4 de 12 · Conteúdo',
+              title: 'Resumos Práticos de Conteúdos & Materiais',
+              desc: 'Sínteses executivas e guias rápidos para você assimilar novos conhecimentos.',
+              img: '../assets/previews/editorial-calendar.svg'
+            },
+            {
+              category: 'Recurso 5 de 12 · Academy',
+              title: 'Trilhas Fundamentais na Academy',
+              desc: 'Aulas essenciais para dominar a inteligência artificial do zero ao prático.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 6 de 12 · Networking',
+              title: 'Acesso à Comunidade Mouras-World',
+              desc: 'Participe do canal geral para trocar ideias, tirar dúvidas e se conectar.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 7 de 12 · Ferramentas Avançadas',
+              title: 'Gerador de Conteúdo Automatizado',
+              desc: 'Criação automática de posts, artigos e roteiros com IA.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 8 de 12 · Ferramentas Avançadas',
+              title: 'Editor de Imagens por IA',
+              desc: 'Crie e edite imagens para suas redes sociais e sites.',
+              img: '../assets/previews/ai-workspace.svg'
+            },
+            {
+              category: 'Recurso 9 de 12 · Organização',
+              title: 'Calendário de Publicações',
+              desc: 'Organize suas postagens com antecedência.',
+              img: '../assets/previews/editorial-calendar.svg'
+            },
+            {
+              category: 'Recurso 10 de 12 · Academy',
+              title: 'Trilha de Iniciante em IA',
+              desc: 'Curso básico para quem está começando do zero.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 11 de 12 · Networking',
+              title: 'Grupo de Discussão',
+              desc: 'Troque ideias com outros membros da comunidade.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 12 de 12 · Suporte',
+              title: 'Suporte por E-mail',
+              desc: 'Atendimento por e-mail para dúvidas técnicas.',
+              img: '../assets/previews/ai-workspace.svg'
+            }
+          ],
+          quickHighlights: [
+            '✓ 12 recursos de aprendizado previstos',
+            '✓ Acesso ao catálogo da comunidade',
+            '✓ 1–2 sessões em grupo por fim de semana',
+            '✓ Sem cartão de crédito necessário'
+          ],
+          features: [
+            'Espaço inicial de ferramentas de IA',
+            'Biblioteca básica de prompts organizados',
+            'Organizador visual de tarefas e ideias',
+            'Resumos de conteúdos e materiais',
+            'Trilhas fundamentais na Academy',
+            'Acesso à comunidade Mouras-World'
+          ],
+          calls: 'Sessões em grupo aos finais de semana com a comunidade.',
+          // 1 LINK
+          links: [
+            { label: 'Criar Conta Gratuita e Acessar 🚀', url: '../conta/index.html', isPrimary: true, detail: 'Acesso imediato e 100% grátis' }
+          ]
+        },
+
+        pro: {
+          code: 'pro',
+          name: 'Pro',
+          badge: 'Mais Popular ⭐',
+          title: 'Plano Pro',
+          subtitle: 'A ferramenta completa para criar, estudar e automatizar projetos com IA.',
+          coverImg: '../assets/checkout-covers/plan-pro.png',
+          priceMain: 'R$ 39,90',
+          pricePeriod: '/ mês',
+          priceDetail: '6 parcelas ou R$ 239,40 à vista',
+          duration: 'Período de 6 meses de acesso completo',
+          slides: [
+            {
+              category: 'Recurso 1 de 21 · Vendas & Copy',
+              title: 'Criador Avançado de Prompts Comerciais',
+              desc: 'Gere copys, ofertas e abordagens de vendas com técnicas avançadas de conversão.',
+              img: '../assets/previews/prompt-library.svg'
+            },
+            {
+              category: 'Recurso 2 de 21 · Inteligência Multimodal',
+              title: 'Assistência Multimodal Inteligente',
+              desc: 'Trabalhe com texto, imagem, voz e documentos em fluxos integrados de IA.',
+              img: '../assets/previews/ai-workspace.svg'
+            },
+            {
+              category: 'Recurso 3 de 21 · Redes & Tráfego',
+              title: 'Gerador de Conteúdos, Legendas & Carrosséis',
+              desc: 'Produza semanas de conteúdo em minutos com designs e roteiros de alto engajamento.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 4 de 21 · Conversão B2B',
+              title: 'Estruturador de Ofertas & Anúncios de Alta Conversão',
+              desc: 'Scripts e estruturas validadas para captar leads e vender soluções para clientes.',
+              img: '../assets/previews/opportunity-pipeline.svg'
+            },
+            {
+              category: 'Recurso 5 de 21 · Automação Nativa',
+              title: 'Sistemas Autônomos de IA & Conectores Inteligentes',
+              desc: 'Tecnologia nativa superior para automações e rotinas automáticas no seu negócio.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 6 de 21 · Formação Prática',
+              title: 'Academy Completa: Vendas, Criação & Escala',
+              desc: 'Aulas práticas direto ao ponto para transformar habilidades em receita real.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 7 de 21 · Automação',
+              title: 'Automação de WhatsApp para Leads',
+              desc: 'Disparo automático de mensagens para captação de clientes.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 8 de 21 · Tráfego',
+              title: 'Gerador de Anúncios para Redes Sociais',
+              desc: 'Crie anúncios para Instagram, Facebook e TikTok.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 9 de 21 · Vendas',
+              title: 'Modelo de Proposta Comercial',
+              desc: 'Templates prontos para enviar propostas aos clientes.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 10 de 21 · Formação',
+              title: 'Treinamento de Fechamento de Vendas',
+              desc: 'Aprenda a fechar contratos recorrentes.',
+              img: '../assets/previews/opportunity-pipeline.svg'
+            },
+            {
+              category: 'Recurso 11 de 21 · Automação',
+              title: 'Conector de CRM para Pequenos Negócios',
+              desc: 'Integração simples com ferramentas de CRM.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 12 de 21 · Suporte',
+              title: 'Suporte por WhatsApp',
+              desc: 'Atendimento pelo WhatsApp para dúvidas rápidas.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 13 de 21 · Academy',
+              title: 'Curso de Copywriting',
+              desc: 'Aprenda a escrever textos que vendem.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 14 de 21 · Formação',
+              title: 'Treinamento de Produtividade',
+              desc: 'Organize seu tempo e entregue mais.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 15 de 21 · Ferramentas',
+              title: 'Editor de Vídeo por IA',
+              desc: 'Edite vídeos curtos automaticamente.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 16 de 21 · Vendas',
+              title: 'Pipeline de Vendas',
+              desc: 'Acompanhe todo o funil de vendas.',
+              img: '../assets/previews/opportunity-pipeline.svg'
+            },
+            {
+              category: 'Recurso 17 de 21 · Networking',
+              title: 'Grupo de Mastermind',
+              desc: 'Troque estratégias com outros empreendedores.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 18 de 21 · Ferramentas',
+              title: 'Gerador de Logos por IA',
+              desc: 'Crie marcas profissionais em segundos.',
+              img: '../assets/previews/ai-workspace.svg'
+            },
+            {
+              category: 'Recurso 19 de 21 · Suporte',
+              title: 'Suporte Prioritário',
+              desc: 'Fila prioritária para atendimento técnico.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 20 de 21 · Formação',
+              title: 'Treinamento de Escala',
+              desc: 'Leve seu negócio para o próximo nível.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 21 de 21 · Vantagem',
+              title: 'Acesso Antecipado a Novos Recursos',
+              desc: 'Teste novas ferramentas antes de todo mundo.',
+              img: '../assets/previews/ai-workspace.svg'
+            }
+          ],
+          quickHighlights: [
+            '✓ 21 recursos liberados na plataforma',
+            '✓ Automações e bots para WhatsApp e Redes',
+            '✓ 1–2 sessões em grupo por fim de semana',
+            '✓ Checkout oficial e seguro da Bilion'
+          ],
+          features: [
+            'Criador avançado de prompts comerciais',
+            'Assistência multimodal (Texto, Imagens e Áudio)',
+            'Geração de legendas, roteiros e carrosséis',
+            'Estruturação de ofertas e anúncios que convertem',
+            'Sistemas autônomos de IA & conectores inteligentes',
+            'Aulas gravadas com estratégias práticas de vendas'
+          ],
+          calls: 'Sessões de acompanhamento em grupo por fim de semana.',
+          // 2 LINKS OBRIGATÓRIOS PARA O PRO
+          links: [
+            { label: 'Pagar por Mês (R$ 39,90/mês)', url: 'https://pay.bilion.com.br/4b4412f6-4409-466c-a527-ea77f2ee3b4c', isPrimary: true, detail: '6 parcelas mensais na Bilion' },
+            { label: 'Pagar 6 Meses à Vista (R$ 239,40)', url: 'https://pay.bilion.com.br/2ea12462-c265-46bb-8e9b-78636c4917db', isPrimary: false, detail: 'Pagamento único com liberação na hora' }
+          ]
+        },
+
+        max: {
+          code: 'max',
+          name: 'Max',
+          badge: 'Alta Performance ⚡',
+          title: 'Plano Max',
+          subtitle: 'Mais recursos, aceleração de projetos e calls agendadas diretamente com o Gabriel.',
+          coverImg: '../assets/checkout-covers/plan-max.png',
+          priceMain: 'R$ 59,90',
+          pricePeriod: '/ mês',
+          priceDetail: '12 parcelas ou R$ 718,80 à vista',
+          duration: 'Período de 1 ano completo',
+          slides: [
+            {
+              category: 'Recurso 1 de 36 · Alta Performance',
+              title: 'Automações Customizadas de Alta Velocidade',
+              desc: 'Processos automatizados com resposta ultra-rápida e conectores personalizados.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 2 de 36 · Prospecção',
+              title: 'MazyOS Scraper Google Maps em Massa',
+              desc: 'Extração contínua de contatos, WhatsApps e empresas locais sem limite de busca.',
+              img: '../assets/previews/agent-orchestration.svg'
+            },
+            {
+              category: 'Recurso 3 de 36 · Propostas',
+              title: 'Modelos de Propostas Comerciais de Alto Ticket',
+              desc: 'Apresentações comerciais estruturadas para cobrar R$ 1.500 a R$ 3.000 por serviço.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 4 de 36 · Atendimento & Vendas',
+              title: 'Banco de Scripts Estratégicos de WhatsApp',
+              desc: 'Abordagens inteligentes que geram resposta e quebram objeções rapidamente.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 5 de 36 · Negociação Avançada',
+              title: 'Trilhas Secretas de Fechamento B2B',
+              desc: 'Treinamento sobre como conduzir reuniões e assinar contratos recorrentes.',
+              img: '../assets/previews/opportunity-pipeline.svg'
+            },
+            {
+              category: 'Recurso 6 de 36 · Acompanhamento Direto',
+              title: 'Calls Individuais com Horário Marcado com Gabriel',
+              desc: 'Mentoria direta 1-a-1 para analisar suas estratégias e acelerar seus ganhos.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 7 de 36 · Ferramentas',
+              title: 'Gerador de Sites por IA',
+              desc: 'Crie sites profissionais automaticamente.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 8 de 36 · Automação',
+              title: 'Funil de Vendas Automatizado',
+              desc: 'Estrutura completa de captação e conversão.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 9 de 36 · Prospecção',
+              title: 'Extrator de Contatos em Massa',
+              desc: 'Colete WhatsApps de empresas locais.',
+              img: '../assets/previews/agent-orchestration.svg'
+            },
+            {
+              category: 'Recurso 10 de 36 · Propostas',
+              title: 'Contratos Digitais Prontos',
+              desc: 'Modelos jurídicos para seus serviços.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 11 de 36 · Formação',
+              title: 'Treinamento de Alta Performance',
+              desc: 'Acelere seus resultados.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 12 de 36 · Suporte',
+              title: 'Suporte Técnico Dedicado',
+              desc: 'Atendimento prioritário.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 13 de 36 · Ferramentas',
+              title: 'Gerador de Conteúdo para Redes',
+              desc: 'Posts, stories e reels automáticos.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 14 de 36 · Vendas',
+              title: 'Estrutura de Lançamento',
+              desc: 'Lançe produtos digitais com estratégia.',
+              img: '../assets/previews/opportunity-pipeline.svg'
+            },
+            {
+              category: 'Recurso 15 de 36 · Automação',
+              title: 'Agendador de Posts',
+              desc: 'Publique automaticamente em todas as redes.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 16 de 36 · Prospecção',
+              title: 'Qualificação de Leads por IA',
+              desc: 'Identifique os melhores prospects.',
+              img: '../assets/previews/agent-orchestration.svg'
+            },
+            {
+              category: 'Recurso 17 de 36 · Formação',
+              title: 'Mentoria em Grupo',
+              desc: 'Calls semanais com especialistas.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 18 de 36 · Ferramentas',
+              title: 'Dashboard de Métricas',
+              desc: 'Acompanhe seus resultados em tempo real.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 19 de 36 · Vendas',
+              title: 'Scripts de Fechamento',
+              desc: 'Roteiros para vender mais.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 20 de 36 · Networking',
+              title: 'Comunidade Exclusiva Max',
+              desc: 'Network com empreendedores de alto ticket.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 21 de 36 · Ferramentas',
+              title: 'Criador de E-books por IA',
+              desc: 'Publique materiais ricos rapidamente.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 22 de 36 · Automação',
+              title: 'Resposta Automática de E-mails',
+              desc: 'Nunca perca um lead.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 23 de 36 · Formação',
+              title: 'Treinamento de Tráfego Pago',
+              desc: 'Anúncios que convertem.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 24 de 36 · Suporte',
+              title: 'Plantão de Dúvidas',
+              desc: 'Atendimento em horário comercial.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 25 de 36 · Ferramentas',
+              title: 'Gerador de Propostas',
+              desc: 'Envie propostas em 1 clique.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 26 de 36 · Vendas',
+              title: 'Checkout Integrado',
+              desc: 'Receba pagamentos direto na plataforma.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 27 de 36 · Prospecção',
+              title: 'Análise de Concorrência',
+              desc: 'Veja o que seus concorrentes fazem.',
+              img: '../assets/previews/agent-orchestration.svg'
+            },
+            {
+              category: 'Recurso 28 de 36 · Formação',
+              title: 'Curso de Escala',
+              desc: 'Leve seu negócio para R$ 10k+.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 29 de 36 · Networking',
+              title: 'Parcerias Estratégicas',
+              desc: 'Conecte-se com outras empresas.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 30 de 36 · Ferramentas',
+              title: 'Criador de Webinars',
+              desc: 'Transmita ao vivo facilmente.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 31 de 36 · Automação',
+              title: 'Seguimento de Clientes',
+              desc: 'Nunca esqueça um follow-up.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 32 de 36 · Suporte',
+              title: 'SLA Prioritário',
+              desc: 'Resposta em até 2 horas.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 33 de 36 · Ferramentas',
+              title: 'Gerador de Assinaturas',
+              desc: 'Crie assinaturas profissionais.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 34 de 36 · Vendas',
+              title: 'Página de Vendas Pronta',
+              desc: 'Converta visitantes em clientes.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 35 de 36 · Formação',
+              title: 'Treinamento de Equipe',
+              desc: 'Capacite seu time.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 36 de 36 · Vantagem',
+              title: 'Acesso a Todas as Novas Funcionalidades',
+              desc: 'Receba tudo que for lançado.',
+              img: '../assets/previews/ai-workspace.svg'
+            }
+          ],
+          quickHighlights: [
+            '✓ 36 recursos avançados liberados',
+            '✓ Calls individuais com o Gabriel',
+            '✓ Suporte prioritário para seus clientes',
+            '✓ Acesso anual a todas as atualizações'
+          ],
+          features: [
+            'Automações customizadas de alta velocidade',
+            'Scrapers de prospecção e extração em massa',
+            'Modelos de propostas comerciais de alto ticket',
+            'Banco de scripts estratégicos de WhatsApp',
+            'Trilhas secretas de fechamento B2B',
+            'Calls com horário marcado com o Gabriel'
+          ],
+          calls: 'Calls individuais com horário marcado para acelerar suas vendas.',
+          // 2 LINKS OBRIGATÓRIOS PARA O MAX
+          links: [
+            { label: 'Pagar por Mês (R$ 59,90/mês)', url: 'https://pay.bilion.com.br/67fec97b-e1cb-4750-bf69-afd40966a6ad', isPrimary: true, detail: 'Assinatura mensal recorrente na Bilion' },
+            { label: 'Pagar 12 Meses à Vista (R$ 718,80)', url: 'https://pay.bilion.com.br/d7b5aabf-58a1-4d87-ac18-4feeddd01232', isPrimary: false, detail: '1 ano completo sem se preocupar' }
+          ]
+        },
+
+        infinity: {
+          code: 'infinity',
+          name: 'Infinity',
+          badge: 'Acesso Vitalício 👑',
+          title: 'Plano Infinity',
+          subtitle: 'Acesso vitalício definitivo, todas as ferramentas presentes e futuras e mentorias diretas.',
+          coverImg: '../assets/checkout-covers/plan-infinity.png',
+          priceMain: 'R$ 1.497',
+          pricePeriod: 'único',
+          priceDetail: 'Pagamento único · Acesso para sempre',
+          duration: 'Acesso Vitalício (Sem mensalidades)',
+          slides: [
+            {
+              category: 'Recurso 1 de 55 · Vitalício Total',
+              title: 'Acesso Vitalício a Tudo Presente e Futuro',
+              desc: 'Receba todas as novas ferramentas, SaaS e módulos lançados sem mensalidades.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 2 de 55 · Web Factory',
+              title: 'Esteira Completa de Criação de Sites por IA',
+              desc: 'Crie e publique sites profissionais em minutos com nossa tecnologia integrada.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 3 de 55 · Operação 24/7',
+              title: 'Automações de Disparo & Atendimento Integradas',
+              desc: 'Estruturas prontas para atender clientes e fechar vendas no automático.',
+              img: '../assets/previews/agent-orchestration.svg'
+            },
+            {
+              category: 'Recurso 4 de 55 · Modelos Validados',
+              title: 'Templates Prontos de Landing Pages Validadas',
+              desc: 'Layouts testados no mercado prontos para personalizar e colocar no ar.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 5 de 55 · Mentoria VIP',
+              title: 'Mentoria Direta com o Gabriel no WhatsApp',
+              desc: 'Canal privado individual para tirar dúvidas e traçar planos para seu negócio.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 6 de 55 · Vantagem Exclusiva',
+              title: 'Prioridade Máxima em Suporte & Novas Features',
+              desc: 'Acesso antecipado (Alpha/Beta) a qualquer ferramenta antes de todo mundo.',
+              img: '../assets/previews/ai-workspace.svg'
+            },
+            {
+              category: 'Recurso 7 de 55 · Ferramentas',
+              title: 'Gerador de Sites Ilimitado',
+              desc: 'Crie tantos sites quantos precisar.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 8 de 55 · Automação',
+              title: 'Funil Completo de Vendas',
+              desc: 'Estrutura total de captação e conversão.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 9 de 55 · Prospecção',
+              title: 'MazyOS Scraper Ilimitado',
+              desc: 'Extração sem limites de contatos.',
+              img: '../assets/previews/agent-orchestration.svg'
+            },
+            {
+              category: 'Recurso 10 de 55 · Propostas',
+              title: 'Contratos Ilimitados',
+              desc: 'Modelos jurídicos sem restrição.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 11 de 55 · Formação',
+              title: 'Treinamento de Alta Performance',
+              desc: 'Acelere seus resultados.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 12 de 55 · Suporte',
+              title: 'Suporte Técnico 24/7',
+              desc: 'Atendimento a qualquer hora.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 13 de 55 · Ferramentas',
+              title: 'Gerador de Conteúdo Ilimitado',
+              desc: 'Conteúdo sem parar para suas redes.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 14 de 55 · Vendas',
+              title: 'Lançamentos Ilimitados',
+              desc: 'Lançe quantos produtos quiser.',
+              img: '../assets/previews/opportunity-pipeline.svg'
+            },
+            {
+              category: 'Recurso 15 de 55 · Automação',
+              title: 'Agendador Ilimitado',
+              desc: 'Publique sem restrições.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 16 de 55 · Prospecção',
+              title: 'Qualificação de Leads Avançada',
+              desc: 'IA identifica os melhores prospects.',
+              img: '../assets/previews/agent-orchestration.svg'
+            },
+            {
+              category: 'Recurso 17 de 55 · Formação',
+              title: 'Mentoria Individual com Gabriel',
+              desc: 'Calls 1-a-1 para seu negócio.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 18 de 55 · Ferramentas',
+              title: 'Dashboard Executivo',
+              desc: 'Métricas completas do seu negócio.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 19 de 55 · Vendas',
+              title: 'Scripts de Alta Conversão',
+              desc: 'Roteiros que realmente vendem.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 20 de 55 · Networking',
+              title: 'Comunidade de Fundadores',
+              desc: 'Network com empreendedores elite.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 21 de 55 · Ferramentas',
+              title: 'E-books Ilimitados',
+              desc: 'Publique quantos quiser.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 22 de 55 · Automação',
+              title: 'E-mails Automatizados',
+              desc: 'Nunca perca um lead.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 23 de 55 · Formação',
+              title: 'Treinamento de Tráfego',
+              desc: 'Anúncios que convertem.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 24 de 55 · Suporte',
+              title: 'Plantão VIP',
+              desc: 'Atendimento exclusivo.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 25 de 55 · Ferramentas',
+              title: 'Gerador de Propostas',
+              desc: 'Envie propostas em 1 clique.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 26 de 55 · Vendas',
+              title: 'Checkout Integrado',
+              desc: 'Receba pagamentos direto.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 27 de 55 · Prospecção',
+              title: 'Análise de Concorrência',
+              desc: 'Acompanhe seus concorrentes.',
+              img: '../assets/previews/agent-orchestration.svg'
+            },
+            {
+              category: 'Recurso 28 de 55 · Formação',
+              title: 'Curso de Escala',
+              desc: 'Leve seu negócio para R$ 10k+.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 29 de 55 · Networking',
+              title: 'Parcerias Estratégicas',
+              desc: 'Conecte-se com empresas.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 30 de 55 · Ferramentas',
+              title: 'Criador de Webinars',
+              desc: 'Transmita ao vivo facilmente.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 31 de 55 · Automação',
+              title: 'Seguimento de Clientes',
+              desc: 'Nunca esqueça um follow-up.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 32 de 55 · Suporte',
+              title: 'SLA Prioritário',
+              desc: 'Resposta em até 2 horas.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 33 de 55 · Ferramentas',
+              title: 'Gerador de Assinaturas',
+              desc: 'Assinaturas profissionais.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 34 de 55 · Vendas',
+              title: 'Página de Vendas',
+              desc: 'Converta visitantes.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 35 de 55 · Formação',
+              title: 'Treinamento de Equipe',
+              desc: 'Capacite seu time.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 36 de 55 · Ferramentas',
+              title: 'Gerador de Logos',
+              desc: 'Crie marcas profissionais.',
+              img: '../assets/previews/ai-workspace.svg'
+            },
+            {
+              category: 'Recurso 37 de 55 · Automação',
+              title: 'Resposta de E-mail',
+              desc: 'Automação de resposta.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 38 de 55 · Formação',
+              title: 'Treinamento de Escala',
+              desc: 'Leve seu negócio para o próximo nível.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 39 de 55 · Networking',
+              title: 'Parcerias Estratégicas',
+              desc: 'Conecte-se com outras empresas.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 40 de 55 · Ferramentas',
+              title: 'Criador de Webinars',
+              desc: 'Transmita ao vivo facilmente.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 41 de 55 · Automação',
+              title: 'Seguimento de Clientes',
+              desc: 'Nunca esqueça um follow-up.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 42 de 55 · Suporte',
+              title: 'SLA Prioritário',
+              desc: 'Resposta em até 2 horas.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 43 de 55 · Ferramentas',
+              title: 'Gerador de Assinaturas',
+              desc: 'Assinaturas profissionais.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 44 de 55 · Vendas',
+              title: 'Página de Vendas Pronta',
+              desc: 'Converta visitantes em clientes.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 45 de 55 · Formação',
+              title: 'Treinamento de Equipe',
+              desc: 'Capacite seu time.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 46 de 55 · Ferramentas',
+              title: 'Gerador de Logos por IA',
+              desc: 'Crie marcas profissionais em segundos.',
+              img: '../assets/previews/ai-workspace.svg'
+            },
+            {
+              category: 'Recurso 47 de 55 · Automação',
+              title: 'Resposta Automática de E-mails',
+              desc: 'Nunca perca um lead.',
+              img: '../assets/previews/automation-flow.svg'
+            },
+            {
+              category: 'Recurso 48 de 55 · Formação',
+              title: 'Treinamento de Tráfego Pago',
+              desc: 'Anúncios que convertem.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 49 de 55 · Suporte',
+              title: 'Plantão de Dúvidas',
+              desc: 'Atendimento em horário comercial.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 50 de 55 · Ferramentas',
+              title: 'Gerador de Propostas',
+              desc: 'Envie propostas em 1 clique.',
+              img: '../assets/previews/business-dashboard.svg'
+            },
+            {
+              category: 'Recurso 51 de 55 · Vendas',
+              title: 'Checkout Integrado',
+              desc: 'Receba pagamentos direto na plataforma.',
+              img: '../assets/previews/content-studio.svg'
+            },
+            {
+              category: 'Recurso 52 de 55 · Prospecção',
+              title: 'Análise de Concorrência',
+              desc: 'Veja o que seus concorrentes fazem.',
+              img: '../assets/previews/agent-orchestration.svg'
+            },
+            {
+              category: 'Recurso 53 de 55 · Formação',
+              title: 'Curso de Escala',
+              desc: 'Leve seu negócio para R$ 10k+.',
+              img: '../assets/previews/academy-board.svg'
+            },
+            {
+              category: 'Recurso 54 de 55 · Networking',
+              title: 'Parcerias Estratégicas',
+              desc: 'Conecte-se com outras empresas.',
+              img: '../assets/previews/guided-learning.svg'
+            },
+            {
+              category: 'Recurso 55 de 55 · Vantagem',
+              title: 'Acesso a Todas as Novas Funcionalidades',
+              desc: 'Receba tudo que for lançado.',
+              img: '../assets/previews/ai-workspace.svg'
+            }
+          ],
+          quickHighlights: [
+            '✓ 55 recursos avançados liberados',
+            '✓ Acesso vitalício para sempre',
+            '✓ Calls estratégicas com o Gabriel',
+            '✓ Canal VIP exclusivo de fundadores'
+          ],
+          features: [
+            'Acesso vitalício a tudo que existe e for lançado',
+            'Esteira completa de criação de sites por IA',
+            'Automações de disparo e atendimento integradas',
+            'Templates prontos de landing pages validadas',
+            'Mentoria direta com o Gabriel para seus projetos',
+            'Prioridade máxima em suporte e novas features'
+          ],
+          calls: 'Acompanhamento estratégico e calls agendadas com o Gabriel.',
+          // 1 LINK
+          links: [
+            { label: 'Garantir Acesso Vitalício (R$ 1.497) 👑', url: 'https://pay.bilion.com.br/c51db06a-67cf-4900-87d1-a7ba62f198f4', isPrimary: true, detail: 'Pagamento único · Vagas estritamente limitadas' }
+          ]
+        }
+      };
+
+      // 2. Identificar qual plano carregar via Query String (?plano=pro)
+      const urlParams = new URLSearchParams(window.location.search);
+      let planKey = (urlParams.get('plano') || 'essencial').toLowerCase();
+      if (!PLAN_DATA[planKey]) planKey = 'essencial';
+      const plan = PLAN_DATA[planKey];
+
+      // 3. Preencher Dados do Plano na Tela
+      document.getElementById('planBadgeText').textContent = plan.badge;
+      document.getElementById('planTitle').textContent = plan.title;
+      document.getElementById('planSubtitle').textContent = plan.subtitle;
+
+      // Card da direita
+      document.getElementById('cardPlanPlanetImg').src = plan.coverImg;
+      document.getElementById('cardPlanPlanetImg').alt = `Capa do ${plan.name}`;
+      document.getElementById('cardPlanName').textContent = plan.name;
+      document.getElementById('cardPlanDuration').textContent = plan.duration;
+      document.getElementById('cardPriceMain').textContent = plan.priceMain;
+      document.getElementById('cardPricePeriod').textContent = plan.pricePeriod;
+      document.getElementById('cardPriceDetail').textContent = plan.priceDetail;
+      document.getElementById('planCallsInfo').textContent = plan.calls;
+
+      // Resumo no Card
+      const highlightsList = document.getElementById('cardQuickHighlights');
+      highlightsList.innerHTML = '';
+      plan.quickHighlights.forEach(text => {
+        const li = document.createElement('li');
+        li.textContent = text;
+        highlightsList.appendChild(li);
+      });
+
+      // Grade de Recursos Inferior
+      const featuresGrid = document.getElementById('planFeaturesGrid');
+      featuresGrid.innerHTML = '';
+      plan.features.forEach(feat => {
+        const item = document.createElement('div');
+        item.className = 'p-4 rounded-xl bg-brand-surface/60 border border-brand-border flex items-start gap-3';
+        item.innerHTML = `
+          <span class="w-5 h-5 rounded-full bg-brand-primary/20 text-brand-accent flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+          <span class="text-xs text-slate-200 font-medium leading-relaxed">${feat}</span>
+        `;
+        featuresGrid.appendChild(item);
+      });
+
+      // BOTÕES DE COMPRA / AÇÃO (1 link para Essencial/Infinity, 2 links para Pro/Max)
+      const checkoutContainer = document.getElementById('checkoutButtonsContainer');
+      checkoutContainer.innerHTML = '';
+      plan.links.forEach(linkInfo => {
+        const a = document.createElement('a');
+        a.href = linkInfo.url;
+        if (linkInfo.url.startsWith('http')) {
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        }
+        if (linkInfo.isPrimary) {
+          a.className = 'btn-gradient w-full py-3.5 px-4 rounded-xl font-bold text-xs sm:text-sm text-center block tracking-wide';
+        } else {
+          a.className = 'w-full py-3 px-4 rounded-xl font-bold text-xs text-center block bg-brand-surface border border-brand-border text-slate-200 hover:border-brand-accent hover:text-white transition';
+        }
+        a.innerHTML = `
+          <span>${linkInfo.label}</span>
+          <span class="block text-[10px] font-normal opacity-80 mt-0.5">${linkInfo.detail}</span>
+        `;
+        a.style.width = '100%';
+        a.style.display = 'block';
+        a.style.marginBottom = '1rem';
+        checkoutContainer.appendChild(a);
+      });
+
+      // 4. Montar os Slides do Carrossel Dinamicamente
+      const track = document.getElementById('carouselTrack');
+      track.innerHTML = '';
+      const slides = plan.slides;
+      const counterEl = document.getElementById('carouselCounter');
+      const dotsContainer = document.getElementById('carouselDots');
+      dotsContainer.innerHTML = '';
+
+      slides.forEach((slide, idx) => {
+        // Slide DOM
+        const slideEl = document.createElement('div');
+        slideEl.className = 'carousel-slide';
+        slideEl.innerHTML = `
+          <div class="relative aspect-video rounded-2xl overflow-hidden bg-brand-surface border border-brand-border/30 group">
+            <img src="${slide.img}" alt="${slide.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex flex-col justify-end p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-brand-accent drop-shadow">${slide.category}</span>
+                <span class="text-[10px] text-slate-400 bg-black/40 px-2 py-0.5 rounded-full border border-white/10">${idx + 1} de ${slides.length}</span>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2 drop-shadow leading-tight">${slide.title}</h3>
+              <p class="text-sm text-slate-200 font-light max-w-md leading-relaxed drop-shadow">${slide.desc}</p>
+              <div class="mt-4 flex items-center gap-2 text-[11px] text-brand-accent font-bold">
+                <span>✓</span>
+                <span>Recurso disponível neste plano</span>
+              </div>
+            </div>
+          </div>
+        `;
+        track.appendChild(slideEl);
+
+        // Dot button
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.ariaLabel = `Ir para o slide ${idx + 1}`;
+        dot.className = `h-2 rounded-full transition-all duration-300 ${idx === 0 ? 'bg-brand-accent w-6' : 'bg-brand-border w-2'}`;
+        dot.addEventListener('click', () => goToSlide(idx));
+        dotsContainer.appendChild(dot);
+      });
+
+      // 5. Lógica de Deslizar Suavemente ("Passando levemente pro lado")
+      let currentSlide = 0;
+      let autoplayTimer = null;
+
+      function updateSlidePosition() {
+        track.style.transform = `translateX(-${currentSlide * 100}%)`;
+        counterEl.textContent = `${currentSlide + 1} de ${slides.length}`;
+
+        // Atualizar dots
+        Array.from(dotsContainer.children).forEach((dot, idx) => {
+          if (idx === currentSlide) {
+            dot.className = 'w-6 h-2 rounded-full bg-brand-accent transition-all duration-300';
+          } else {
+            dot.className = 'w-2 h-2 rounded-full bg-brand-border hover:bg-slate-500 transition-all duration-300';
+          }
+        });
+      }
+
+      function nextSlide() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        updateSlidePosition();
+      }
+
+      function prevSlide() {
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        updateSlidePosition();
+      }
+
+      function goToSlide(idx) {
+        currentSlide = idx;
+        updateSlidePosition();
+        resetAutoplay();
+      }
+
+      document.getElementById('carouselPrevBtn').addEventListener('click', () => {
+        prevSlide();
+        resetAutoplay();
+      });
+
+      document.getElementById('carouselNextBtn').addEventListener('click', () => {
+        nextSlide();
+        resetAutoplay();
+      });
+
+      // Autoplay: passa levemente pro lado a cada 4 segundos
+      function startAutoplay() {
+        stopAutoplay();
+        autoplayTimer = setInterval(nextSlide, 4200);
+      }
+
+      function stopAutoplay() {
+        if (autoplayTimer) {
+          clearInterval(autoplayTimer);
+          autoplayTimer = null;
+        }
+      }
+
+      function resetAutoplay() {
+        stopAutoplay();
+        startAutoplay();
+      }
+
+      // Pausa o autoplay ao interagir com o mouse ou toque
+      const wrapper = document.getElementById('carouselWrapper');
+      wrapper.addEventListener('mouseenter', stopAutoplay);
+      wrapper.addEventListener('mouseleave', startAutoplay);
+
+      // Suporte a Arrastar (Pointer Drag suave)
+      let startX = 0;
+      let isDragging = false;
+
+      wrapper.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        startX = e.clientX;
+        stopAutoplay();
+      });
+
+      wrapper.addEventListener('pointerup', (e) => {
+        if (!isDragging) return;
+        isDragging = false;
+        const diffX = e.clientX - startX;
+        if (diffX < -35) {
+          nextSlide(); // Arrasta suavemente para a esquerda -> próximo
+        } else if (diffX > 35) {
+          prevSlide(); // Arrasta suavemente para a direita -> anterior
+        }
+        startAutoplay();
+      });
+
+      wrapper.addEventListener('pointercancel', () => {
+        isDragging = false;
+        startAutoplay();
+      });
+
+      // Inicia a posição e a transição suave
+      updateSlidePosition();
+      startAutoplay();
+
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs><radialGradient id="bg" cx="50%" cy="40%" r="70%"><stop offset="0%" stop-color="#1a1030"/><stop offset="100%" stop-color="#0a0612"/></radialGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#c084fc"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#c084fc" stroke-width="1"><path d="M0 200 H1920 M0 400 H1920 M0 600 H1920 M0 800 H1920"/></g>
+  <g filter="url(#glow)" transform="translate(960 540)">
+    <rect x="-120" y="-150" width="240" height="300" rx="20" fill="none" stroke="url(#neon)" stroke-width="4"/>
+    <circle cx="0" cy="-100" r="25" fill="#7c3aed"/>
+    <path d="M-80 -20 H80 M-80 20 H80 M-80 60 H40" stroke="#c084fc" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-160 0 L-120 0 M160 0 L120 0" stroke="#c084fc" stroke-width="3"/>
+  </g>
+  <text x="960" y="900" font-family="Inter, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#f1f0f5">Mouras-World · Bot de atendimento</text>
+</svg>

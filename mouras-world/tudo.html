@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Central Completa · Tudo Feito & Próximos Passos | Mouras-World</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#0A0612',
+              card: '#120B1E',
+              surface: '#1A1030',
+              border: '#241A3A',
+              primary: '#7C3AED',
+              primaryHover: '#5B21B6',
+              accent: '#C084FC',
+              accentGlow: '#A855F7'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Syne', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    body {
+      background-color: #0A0612;
+      color: #F1F0F5;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Syne', 'Inter', sans-serif;
+    }
+    .glass-card {
+      background: rgba(18, 11, 30, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(124, 58, 237, 0.22);
+    }
+    .btn-gradient {
+      background: linear-gradient(135deg, #7C3AED 0%, #5B21B6 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      transition: all 0.25s ease;
+      box-shadow: 0 8px 20px -6px rgba(124, 58, 237, 0.5);
+    }
+    .btn-gradient:hover {
+      opacity: 0.95;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px -6px rgba(124, 58, 237, 0.65);
+    }
+  </style>
+</head>
+<body class="selection:bg-purple-500 selection:text-white min-h-screen flex flex-col justify-between relative">
+
+  <!-- Glows de Fundo -->
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-brand-primary/15 blur-[140px] pointer-events-none"></div>
+
+  <!-- NAVBAR -->
+  <header class="glass-card border-b border-brand-border sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="assets/logo.png" alt="Mouras-World" class="w-10 h-10 object-contain group-hover:scale-105 transition-transform">
+        <div class="leading-none">
+          <span class="text-sm font-black tracking-wide text-white">MOURAS<span class="text-brand-primary">-WORLD</span></span>
+          <span class="text-[9px] uppercase tracking-[0.2em] text-brand-accent block font-semibold mt-0.5">Central Executiva do Gabriel</span>
+        </div>
+      </a>
+      <div class="flex items-center gap-3">
+        <a href="index.html" class="text-xs text-slate-300 hover:text-white transition px-3 py-1.5 rounded-lg bg-brand-surface border border-brand-border font-medium">Home</a>
+        <a href="planos/detalhe.html?plano=pro" class="text-xs text-slate-300 hover:text-white transition px-3 py-1.5 rounded-lg bg-brand-surface border border-brand-border font-medium">Planos</a>
+        <a href="conta/index.html" class="text-xs text-slate-300 hover:text-white transition px-3 py-1.5 rounded-lg bg-brand-surface border border-brand-border font-medium">Cadastro</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-10 relative z-10 w-full flex-1 space-y-12">
+    
+    <!-- Hero / Apresentação -->
+    <div class="text-center max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-primary/20 border border-brand-accent/30 text-brand-accent text-xs font-bold uppercase tracking-wider mb-4">
+        <span>⚡ Ecossistema Completo Mouras-World</span>
+      </div>
+      <h1 class="font-display text-3xl sm:text-5xl font-black text-white mb-4">
+        Tudo o Que Você Construiu &<br>
+        <span class="bg-gradient-to-r from-purple-400 via-brand-accent to-purple-200 bg-clip-text text-transparent">O Que Precisa Fazer Agora</span>
+      </h1>
+      <p class="text-slate-300 text-sm sm:text-base font-light">
+        Painel de controle unificado com cada linha de código, módulo, automação criada com o Claude Code e a esteira de execução das próximas etapas.
+      </p>
+    </div>
+
+    <!-- Estatísticas Rápidas -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="glass-card p-5 rounded-2xl text-center border border-brand-border">
+        <span class="text-3xl font-black text-white block">100+</span>
+        <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Skills Ativas</span>
+      </div>
+      <div class="glass-card p-5 rounded-2xl text-center border border-brand-border">
+        <span class="text-3xl font-black text-brand-accent block">4</span>
+        <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Planos Completos</span>
+      </div>
+      <div class="glass-card p-5 rounded-2xl text-center border border-brand-border">
+        <span class="text-3xl font-black text-emerald-400 block">3</span>
+        <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Motores Locais (Web, Bot, Scraper)</span>
+      </div>
+      <div class="glass-card p-5 rounded-2xl text-center border border-brand-border">
+        <span class="text-3xl font-black text-purple-400 block">15</span>
+        <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Frentes Empresariais</span>
+      </div>
+    </div>
+
+    <!-- SEÇÃO 1: TUDO O QUE VOCÊ FEZ COM O CLAUDE CODE -->
+    <section class="space-y-6">
+      <div class="flex items-center justify-between border-b border-brand-border pb-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Concluído e Funcional
+          </span>
+          <h2 class="font-display text-2xl font-black text-white mt-1">1. Tudo o Que Você Construiu</h2>
+        </div>
+        <span class="text-xs text-slate-400">Totalmente integrado</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        
+        <!-- Card 1: Plataforma & Design System -->
+        <div class="glass-card p-6 rounded-2xl border border-brand-border hover:border-brand-accent transition space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-xl">
+            🪐
+          </div>
+          <h3 class="text-base font-bold text-white">Identidade Oficial Mouras-World</h3>
+          <p class="text-xs text-slate-300 font-light leading-relaxed">
+            Logo oficial do planeta roxo com anéis orbitais, paleta dark cósmica (#0A0612, #7C3AED, #C084FC), tipografia Syne/Inter e estética editorial premium.
+          </p>
+          <a href="index.html" class="inline-flex items-center gap-1.5 text-xs text-brand-accent font-semibold hover:underline">
+            Acessar Home Oficial →
+          </a>
+        </div>
+
+        <!-- Card 2: Planos com Carrosséis Independentes -->
+        <div class="glass-card p-6 rounded-2xl border border-brand-border hover:border-brand-accent transition space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-xl">
+            💎
+          </div>
+          <h3 class="text-base font-bold text-white">Sistema de Planos & Carrosséis</h3>
+          <p class="text-xs text-slate-300 font-light leading-relaxed">
+            4 planos completos (Essencial, Pro, Max, Infinity) com capas personalizadas na mesma cor roxa, carrosséis de 6 módulos exclusivos deslizando suavemente pro lado e botões de checkout.
+          </p>
+          <a href="planos/detalhe.html?plano=pro" class="inline-flex items-center gap-1.5 text-xs text-brand-accent font-semibold hover:underline">
+            Ver Página de Planos →
+          </a>
+        </div>
+
+        <!-- Card 3: Cadastro Instantâneo -->
+        <div class="glass-card p-6 rounded-2xl border border-brand-border hover:border-brand-accent transition space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-xl">
+            ⚡
+          </div>
+          <h3 class="text-base font-bold text-white">Cadastro Enxuto & Sem Telefone</h3>
+          <p class="text-xs text-slate-300 font-light leading-relaxed">
+            Fluxo limpo com Nome, E-mail e Senha (com toggle de olho 👁️), sem exigência de telefone e com redirecionamento direto e instantâneo para a plataforma.
+          </p>
+          <a href="conta/index.html" class="inline-flex items-center gap-1.5 text-xs text-brand-accent font-semibold hover:underline">
+            Testar Tela de Cadastro →
+          </a>
+        </div>
+
+        <!-- Card 4: MazyOS Scraper Google Maps -->
+        <div class="glass-card p-6 rounded-2xl border border-brand-border hover:border-brand-accent transition space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-xl">
+            🗺️
+          </div>
+          <h3 class="text-base font-bold text-white">MazyOS Scraper (Google Maps)</h3>
+          <p class="text-xs text-slate-300 font-light leading-relaxed">
+            Motor local de extração de empresas locais em massa, com filtro de notas (≥ 4.4★), avaliações, celular/WhatsApp e detecção de negócios sem site próprio.
+          </p>
+          <span class="inline-block text-[11px] text-emerald-400 font-semibold bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">
+            Painel Ativo na porta 8080
+          </span>
+        </div>
+
+        <!-- Card 5: WhatsApp Bot Outbound -->
+        <div class="glass-card p-6 rounded-2xl border border-brand-border hover:border-brand-accent transition space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-xl">
+            💬
+          </div>
+          <h3 class="text-base font-bold text-white">WhatsApp Bot & Prospecção</h3>
+          <p class="text-xs text-slate-300 font-light leading-relaxed">
+            Automação baseada em Baileys autenticada e pronta para disparo de abordagens de alto valor (entrega da prévia pronta do site sem pedir nada em troca).
+          </p>
+          <span class="inline-block text-[11px] text-emerald-400 font-semibold bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">
+            Serviço Ativo na porta 3031
+          </span>
+        </div>
+
+        <!-- Card 6: 100+ Skills e MazyOS -->
+        <div class="glass-card p-6 rounded-2xl border border-brand-border hover:border-brand-accent transition space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-xl">
+            🧠
+          </div>
+          <h3 class="text-base font-bold text-white">Mais de 100 Skills Especializadas</h3>
+          <p class="text-xs text-slate-300 font-light leading-relaxed">
+            Biblioteca de inteligência em marketing, copy, SEO, prospecção, reels, fechamento e automações integradas na raiz do Claude Code e MazyOS.
+          </p>
+          <span class="inline-block text-[11px] text-brand-accent font-semibold bg-brand-primary/10 px-2.5 py-0.5 rounded-full border border-brand-accent/20">
+            Pasta .agents/skills/
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: TUDO O QUE VOCÊ PRECISA FAZER AINDA -->
+    <section class="space-y-6">
+      <div class="flex items-center justify-between border-b border-brand-border pb-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+            Próximos Passos & Prioridades
+          </span>
+          <h2 class="font-display text-2xl font-black text-white mt-1">2. As Coisas Que Você Precisa Fazer Ainda</h2>
+        </div>
+        <span class="text-xs text-slate-400">Roadmap Operacional</span>
+      </div>
+
+      <div class="space-y-4">
+
+        <!-- Passo 1: Bilion Products -->
+        <div class="glass-card p-6 rounded-2xl border border-amber-500/30 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1 max-w-2xl">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">PRIORIDADE IMEDIATA</span>
+              <h3 class="text-base font-bold text-white">Cadastrar os Produtos Max e Infinity na Bilion</h3>
+            </div>
+            <p class="text-xs text-slate-300 font-light">
+              Entrar em <code class="text-brand-accent">app.bilion.com.br/products</code>, subir as capas oficiais roxas (<code class="text-slate-300">plan-max.png</code> e <code class="text-slate-300">plan-infinity.png</code>), colocar a página de vendas <code class="text-slate-300">https://moura-hub.vercel.app/mouras-world/planos/</code> e pegar os links de checkout.
+            </p>
+          </div>
+          <a href="https://app.bilion.com.br/products" target="_blank" rel="noopener noreferrer" class="btn-gradient px-4 py-2.5 rounded-xl text-xs font-bold shrink-0 text-center">
+            Abrir Painel Bilion ↗
+          </a>
+        </div>
+
+        <!-- Passo 2: Publicar no Vercel -->
+        <div class="glass-card p-6 rounded-2xl border border-brand-border flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1 max-w-2xl">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-purple-500/20 text-brand-accent border border-brand-border">HOSPEDAGEM</span>
+              <h3 class="text-base font-bold text-white">Publicar a Versão Final no Vercel (moura-hub.vercel.app)</h3>
+            </div>
+            <p class="text-xs text-slate-300 font-light">
+              Subir o repositório no GitHub e fazer o deploy no Vercel para que todo o site e os previews de demonstração fiquem acessíveis publicamente na internet 24/7.
+            </p>
+          </div>
+          <span class="text-xs text-slate-400 font-medium px-3 py-1.5 rounded-lg bg-brand-surface border border-brand-border shrink-0">
+            Aguardando Push Git
+          </span>
+        </div>
+
+        <!-- Passo 3: Fechar os Primeiros Clientes -->
+        <div class="glass-card p-6 rounded-2xl border border-brand-border flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1 max-w-2xl">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">MONETIZAÇÃO</span>
+              <h3 class="text-base font-bold text-white">Fechar os Primeiros Clientes de Criação de Sites</h3>
+            </div>
+            <p class="text-xs text-slate-300 font-light">
+              Disparar a prospecção no WhatsApp para negócios de Zona Oeste de SP (hamburguerias, espetinhos, barbearias) entregando a prévia pronta. Meta: primeiros R$ 500 a R$ 1.500 de receita.
+            </p>
+          </div>
+          <span class="text-xs text-emerald-400 font-semibold px-3 py-1.5 rounded-lg bg-emerald-500/10 border border-emerald-500/20 shrink-0">
+            Meta: 1º Cliente
+          </span>
+        </div>
+
+        <!-- Passo 4: Conectar Supabase Real -->
+        <div class="glass-card p-6 rounded-2xl border border-brand-border flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1 max-w-2xl">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-blue-500/20 text-blue-300 border border-blue-500/30">BANCO DE DADOS</span>
+              <h3 class="text-base font-bold text-white">Persistência de Membros no Supabase</h3>
+            </div>
+            <p class="text-xs text-slate-300 font-light">
+              Conectar o formulário de cadastro de <code class="text-slate-300">conta/index.html</code> diretamente na tabela <code class="text-slate-300">profiles</code> do Supabase para guardar usuários cadastrados na nuvem.
+            </p>
+          </div>
+          <span class="text-xs text-slate-400 font-medium px-3 py-1.5 rounded-lg bg-brand-surface border border-brand-border shrink-0">
+            Estruturado em /app/supabase
+          </span>
+        </div>
+
+        <!-- Passo 5: Gravar Aulas da Academy -->
+        <div class="glass-card p-6 rounded-2xl border border-brand-border flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1 max-w-2xl">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">CONTEÚDO</span>
+              <h3 class="text-base font-bold text-white">Gravar as Primeiras Aulas Práticas da Academy</h3>
+            </div>
+            <p class="text-xs text-slate-300 font-light">
+              Gravar a trilha introdutória mostrando como você cria sites do zero com IA e fecha vendas, alimentando o portal de membros do Mouras-World.
+            </p>
+          </div>
+          <span class="text-xs text-slate-400 font-medium px-3 py-1.5 rounded-lg bg-brand-surface border border-brand-border shrink-0">
+            Módulo em /academy
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: AS 15 FRENTES EMPRESARIAIS FUTURAS -->
+    <section class="glass-card p-6 sm:p-8 rounded-3xl border border-brand-border space-y-6">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-accent block mb-1">Visão de Longo Prazo</span>
+        <h2 class="font-display text-2xl font-black text-white">As 15 Frentes Empresariais da Mouras-World</h2>
+        <p class="text-xs sm:text-sm text-slate-400 mt-1 font-light">
+          Documentadas no seu plano de negócios oficial para serem ativadas conforme a receita for escalando.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">1. Moura.ai Technologies</span> — Agentes e IA aplicada</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">2. Mouras Technology</span> — Softwares, SaaS e plataformas</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">3. Mouras Robotics</span> — Robótica e hardware autônomo</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">4. Mouras Space</span> — Aeroespacial e satélites</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">5. Mouras Health</span> — Biotecnologia e diagnósticos</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">6. Mouras Energy</span> — Energia limpa e renovável</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">7. Mouras Capital</span> — Investimentos e venture capital</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">8. Mouras Studios</span> — Mídia, streaming e entretenimento</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">9. Mouras Education</span> — Formação e cursos executivos</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">10. Mouras Mobility</span> — Veículos autônomos e logística</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">11. Mouras Security</span> — Cibersegurança e defesa digital</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">12. Mouras Real Estate</span> — Cidades inteligentes e imóveis</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">13. Mouras Commerce</span> — E-commerce e marketplaces</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">14. Mouras Agro</span> — Agritech e sustentabilidade</div>
+        <div class="p-3.5 rounded-xl bg-brand-surface/50 border border-brand-border"><span class="text-brand-accent font-bold">15. Mouras Foundation</span> — Filantropia e impacto social</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="py-8 border-t border-brand-border text-center text-xs text-slate-500 relative z-10">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <img src="assets/logo.png" alt="" class="w-6 h-6 object-contain">
+        <span class="text-white font-bold">MOURAS-WORLD</span>
+      </div>
+      <div>© 2026 Mouras-World · Desenvolvido por Gabriel Moura</div>
+      <a href="index.html" class="hover:text-white transition">Ir para Home</a>
+    </div>
+  </footer>
+
+</body>
+</html>

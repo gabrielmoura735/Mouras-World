@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="background" x1="70" y1="20" x2="890" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1030"/>
+      <stop offset="1" stop-color="#0A0612"/>
+    </linearGradient>
+    <linearGradient id="progress" x1="110" y1="352" x2="490" y2="352" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="28" fill="url(#background)"/>
+  <rect x="58" y="46" width="844" height="448" rx="22" fill="#10091C" stroke="#392654"/>
+  <path d="M58 104h844" stroke="#392654"/>
+  <circle cx="88" cy="75" r="6" fill="#A855F7"/>
+  <circle cx="108" cy="75" r="6" fill="#5B21B6"/>
+  <circle cx="128" cy="75" r="6" fill="#33264A"/>
+  <text x="164" y="81" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">MOURAS ACADEMY / TRILHAS</text>
+  <text x="88" y="151" fill="#F1F0F5" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">Aprender em etapas</text>
+  <text x="88" y="178" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="13">Aulas e projetos apresentados como uma jornada conceitual.</text>
+  <path d="M161 287h638" stroke="#392654" stroke-width="8" stroke-linecap="round"/>
+  <path d="M161 287h402" stroke="url(#progress)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="161" cy="287" r="22" fill="#7C3AED" stroke="#C084FC" stroke-width="3"/>
+  <circle cx="480" cy="287" r="22" fill="#7C3AED" stroke="#C084FC" stroke-width="3"/>
+  <circle cx="799" cy="287" r="22" fill="#241A3A" stroke="#6B557F" stroke-width="3"/>
+  <rect x="88" y="328" width="220" height="70" rx="14" fill="#171025" stroke="#392654"/>
+  <rect x="370" y="328" width="220" height="70" rx="14" fill="#171025" stroke="#7C3AED"/>
+  <rect x="652" y="328" width="220" height="70" rx="14" fill="#171025" stroke="#392654"/>
+  <text x="110" y="357" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">FUNDAMENTOS</text>
+  <text x="110" y="380" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="12">Conteúdo introdutório</text>
+  <text x="392" y="357" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">PROJETO GUIADO</text>
+  <text x="392" y="380" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="12">Aprender fazendo</text>
+  <text x="674" y="357" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">PRÓXIMOS PASSOS</text>
+  <text x="674" y="380" fill="#A09BB5" font-family="Inter,Arial,sans-serif" font-size="12">Trilha a explorar</text>
+  <rect x="88" y="430" width="784" height="32" rx="10" fill="#241A3A"/>
+  <text x="110" y="451" fill="#C084FC" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">ILUSTRAÇÃO CONCEITUAL · NÃO É UMA TELA FUNCIONAL</text>
+</svg>

@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <base href="/mouras-world/comunidade/">
-  <title>Comunidade | Mouras-World</title>
-  <link rel="icon" type="image/png" href="/mouras-world/assets/logo.png">
+    <title>Comunidade | Mouras-World</title>
+  <link rel="icon" type="image/png" href="../assets/logo.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -39,7 +38,7 @@
   <header class="sticky top-0 z-50 glass-card border-b border-brand-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
       <a href="../index.html" class="flex items-center gap-2.5 group shrink-0">
-        <img src="/mouras-world/assets/logo.png" alt="Mouras-World" class="w-9 h-9 rounded-lg object-contain bg-brand-primary/10 group-hover:scale-105 transition-transform duration-300">
+        <img src="../assets/logo.png" alt="Mouras-World" class="w-9 h-9 object-contain group-hover:scale-105 transition-transform duration-300">
         <div class="leading-none">
           <span class="text-sm font-black tracking-wide text-white">MOURAS<span class="text-brand-primary">-WORLD</span></span>
           <span class="text-[8px] uppercase tracking-[0.2em] text-brand-accent block font-semibold mt-0.5">Comunidade</span>
@@ -239,18 +238,18 @@
       <h3 class="text-3xl sm:text-4xl font-black text-white mb-4">Bora fazer parte?</h3>
       <p class="text-slate-400 mb-8">Deixe seu contato que te explicamos como entrar — grátis ou em um plano. Sem compromisso.</p>
       <div class="glass-card rounded-2xl p-6 sm:p-8 text-left border-brand-primary/40">
-        <form onsubmit="event.preventDefault(); alert('Recebemos seu interesse! Em breve entramos em contato pra te dar as boas-vindas à comunidade.'); this.reset();" class="space-y-4">
+        <form id="formEntrada" class="space-y-4">
           <div>
             <label class="block text-xs font-semibold text-slate-300 mb-1">Seu nome</label>
-            <input type="text" required placeholder="Como quer ser chamado(a)" class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-brand-border text-white text-sm focus:outline-none focus:border-brand-primary">
+            <input type="text" required id="contatoEntrada" placeholder="Como quer ser chamado(a)" class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-brand-border text-white text-sm focus:outline-none focus:border-brand-primary">
           </div>
           <div>
             <label class="block text-xs font-semibold text-slate-300 mb-1">WhatsApp ou e-mail</label>
-            <input type="text" required placeholder="Pra gente te dar as boas-vindas" class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-brand-border text-white text-sm focus:outline-none focus:border-brand-primary">
+            <input type="text" required id="nomeEntrada" placeholder="Pra gente te dar as boas-vindas" class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-brand-border text-white text-sm focus:outline-none focus:border-brand-primary">
           </div>
           <div>
             <label class="block text-xs font-semibold text-slate-300 mb-1">Qual caminho combina com você?</label>
-            <select required class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-brand-border text-white text-sm focus:outline-none focus:border-brand-primary">
+            <select required id="caminhoEntrada" class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-brand-border text-white text-sm focus:outline-none focus:border-brand-primary">
               <option value="essencial">Quero entrar no Essencial grátis</option>
               <option value="planos-pagos">Quero conhecer Pro, Max e Infinity</option>
               <option value="duvida">Ainda tenho dúvidas, quero conversar</option>
@@ -258,7 +257,7 @@
           </div>
           <div>
             <label class="block text-xs font-semibold text-slate-300 mb-1">Onde você está hoje?</label>
-            <select required class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-brand-border text-white text-sm focus:outline-none focus:border-brand-primary">
+            <select required id="nivelEntrada" class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-brand-border text-white text-sm focus:outline-none focus:border-brand-primary">
               <option value="iniciante">Iniciante — começando do zero</option>
               <option value="medio">Médio — já tenho alguma base</option>
               <option value="intermediario">Intermediário</option>
@@ -278,7 +277,7 @@
   <footer class="bg-brand-dark border-t border-brand-border py-10 text-xs text-slate-400">
     <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
       <a href="../index.html" class="flex items-center gap-2">
-        <img src="/mouras-world/assets/logo.png" alt="Mouras-World" class="w-8 h-8 rounded-lg object-contain bg-brand-primary/10">
+        <img src="../assets/logo.png" alt="Mouras-World" class="w-8 h-8 object-contain">
         <span class="text-white font-black">MOURAS-WORLD</span>
       </a>
       <div>© 2026 Mouras-World · Comunidade</div>
@@ -288,6 +287,7 @@
 
   <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] hidden"><div class="glass-card rounded-xl px-5 py-3 border border-brand-primary/50 badge-glow flex items-center gap-3"><span class="text-xl">🎉</span><span class="text-sm font-semibold text-white">Post publicado no mural!</span></div></div>
 
+  <script src="../assets/plan-gate.js"></script>
   <script src="../assets/anim.js"></script>
   <script>
     (function(){
@@ -339,9 +339,11 @@
             (p.type==='foto'||p.type==='video'||p.type==='doc'?'<div class="mt-3 aspect-video rounded-xl bg-gradient-to-br from-brand-surface to-brand-dark flex items-center justify-center text-3xl text-slate-600">'+tm.emoji+'</div>':'')+
             '<div class="flex items-center gap-4 mt-3 text-xs text-slate-400">'+
               '<button class="likeBtn hover:text-brand-accent transition" data-i="'+idx+'">💜 <span>'+(p.likes||0)+'</span></button>'+
-              '<span>💬 comentar</span>'+
+              '<button class="commentBtn hover:text-brand-accent transition" data-i="'+idx+'">💬 '+((p.comments||[]).length)+' comentar</button>'+
               (!p.seed?'<button class="rmBtn ml-auto hover:text-red-400 transition" data-i="'+idx+'">remover</button>':'')+
-            '</div>';
+            '</div>'+
+            (p.comments&&p.comments.length? '<div class="mt-2 pl-10 space-y-1">'+p.comments.map(function(c){ return '<div class="text-[10px] text-slate-400"><span class="font-bold text-xs text-brand-accent">'+esc(c.name||'Você')+'</span> '+esc(c.text)+'</div>'; }).join('')+'</div>':'')+
+          '</div>';
           el.querySelector('.likeBtn').addEventListener('click',function(){ var l=getFeed(); l[idx].likes=(l[idx].likes||0)+1; save(l); renderFeed(); });
           var rm=el.querySelector('.rmBtn'); if(rm){ rm.addEventListener('click',function(){ var l=getFeed(); l.splice(idx,1); save(l); renderFeed(); }); }
           f.appendChild(el);
@@ -350,9 +352,32 @@
       $('postBtn').addEventListener('click',function(){
         var txt=$('postText').value.trim();
         if(!txt){ $('postText').focus(); $('postText').style.borderColor='#ef4444'; setTimeout(function(){ $('postText').style.borderColor=''; },1500); return; }
-        var l=getFeed(); l.unshift({ type:cur, name:$('postName').value.trim()||'Membro', text:txt, t:Date.now(), likes:0 }); save(l);
+        var l=getFeed(); l.unshift({ type:cur, name:$('postName').value.trim()||'Membro', text:txt, t:Date.now(), likes:0, comments:[] }); save(l);
         $('postText').value=''; renderFeed();
         var t=$('toast'); t.classList.remove('hidden'); setTimeout(function(){ t.classList.add('hidden'); },2600);
+      });
+
+      // Comentários e curtidas
+      document.addEventListener('click',function(e){
+        var btn=e.target.closest('.commentBtn');
+        if(btn){ var idx=btn.getAttribute('data-i'); var l=getFeed(); var p=l[idx]; var c=prompt('Escreva seu comentário:'); if(c&&c.trim()){ p.comments.push({name:'Você',text:c.trim(),t:Date.now()}); save(l); renderFeed(); } }
+        var likeBtn=e.target.closest('.likeBtn');
+        if(likeBtn){ var idx=likeBtn.getAttribute('data-i'); var l=getFeed(); l[idx].likes=(l[idx].likes||0)+1; save(l); renderFeed(); }
+        var rm=e.target.closest('.rmBtn'); if(rm){ var idx=rm.getAttribute('data-i'); var l=getFeed(); l.splice(idx,1); save(l); renderFeed(); }
+      });
+
+      // Formulário de entrada na comunidade
+      document.getElementById('formEntrada').addEventListener('submit',function(e){
+        e.preventDefault();
+        var nome=document.getElementById('nomeEntrada').value.trim();
+        var contato=document.getElementById('contatoEntrada').value.trim();
+        var caminho=document.getElementById('caminhoEntrada').value;
+        var nivel=document.getElementById('nivelEntrada').value;
+        if(!nome||!contato){ alert('Preencha nome e contato.'); return; }
+        var userData={email:contato,nome:nome,caminho:caminho,nivel:nivel,logadoEm:new Date().toISOString()};
+        localStorage.setItem('mw_usuario_logado',JSON.stringify(userData));
+        alert('Boas-vindas à comunidade, '+nome+'! Você será direcionado para a plataforma.');
+        window.location.href='../conta/index.html';
       });
       renderTypes(); renderFeed();
     })();

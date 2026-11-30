@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mouras-Books | Mouras-World</title>
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        colors: { brand: {
+          dark: '#0A0612', card: '#120B1E', surface: '#1A1030', border: '#241A3A',
+          primary: '#7C3AED', primaryHover: '#5B21B6', accent: '#C084FC', accentGlow: '#A855F7'
+        }},
+        fontFamily: { sans: ['Inter','system-ui','sans-serif'], display: ['Syne','Inter','sans-serif'] }
+      }}
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/anim.css">
+  <style>
+    body { background-color:#0A0612; color:#F1F0F5; font-family:'Inter',sans-serif; overflow-x:hidden; }
+    h1,h2,h3,h4,.font-display { font-family:'Syne','Inter',sans-serif; }
+    .brand-gradient-text { background:linear-gradient(135deg,#A855F7 0%,#7C3AED 50%,#5B21B6 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .glass-card { background:rgba(18,11,30,0.75); backdrop-filter:blur(12px); border:1px solid rgba(124,58,237,0.2); }
+    .glass-card-hover:hover { border-color:rgba(168,85,247,0.5); transform:translateY(-3px); transition:all .25s ease; }
+  </style>
+</head>
+<body>
+  <div class="fixed top-0 left-0 right-0 z-[60] bg-brand-primary/10 border-b border-brand-primary/20 text-center py-1.5 text-xs text-brand-accent">
+    ✦ PRÉVIA — Mouras-Books em construção. Participe do Laboratório e ajude a moldar.
+  </div>
+  <header class="sticky top-0 z-50 glass-card border-b border-brand-border mt-7">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-2.5 group shrink-0">
+        <img src="../assets/logo.png" alt="Mouras-World" class="w-9 h-9 object-contain group-hover:scale-105 transition-transform duration-300">
+        <div class="leading-none">
+          <span class="text-sm font-black tracking-wide text-white">MOURAS<span class="text-brand-primary">-WORLD</span></span>
+          <span class="text-[8px] uppercase tracking-[0.2em] text-brand-accent block font-semibold mt-0.5">Mouras-Books</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 text-[13px] font-medium text-slate-300">
+        <a href="../index.html" class="hover:text-brand-primary transition">Início</a>
+        <a href="../comunidade/index.html" class="hover:text-brand-primary transition">Comunidade</a>
+        <a href="../academy/index.html" class="hover:text-brand-primary transition">Academy</a>
+        <a href="../criar/index.html" class="hover:text-brand-primary transition">Criar</a>
+        <a href="../laboratorio/index.html" class="hover:text-brand-primary transition">Laboratório</a>
+      </nav>
+      <a href="../conta/index.html" class="hidden sm:flex px-4 py-2 rounded-lg font-bold text-[13px] bg-gradient-to-r from-brand-primary to-purple-700 text-white hover:from-purple-500 hover:to-brand-primary transition-all shadow-md">
+        Entrar
+      </a>
+    </div>
+  </header>
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div class="text-center max-w-4xl mx-auto mb-16 reveal">
+      <h2 class="text-xs uppercase tracking-widest text-brand-accent font-bold mb-2">📚</h2>
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight mb-5">
+        Mouras-Books
+      </h1>
+      <p class="text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+        200 e-books para ajudar você a crescer — de finanças, negócios, tecnologia e muito mais.
+        Alguns são grátis, outros estão disponíveis para compra.
+      </p>
+    </div>
+    <div class="glass-card rounded-2xl p-6 mb-10 reveal">
+      <div class="flex flex-col sm:flex-row gap-4 items-center">
+        <input type="text" id="buscaLivro" placeholder="Buscar título, nicho ou tema..."
+          class="w-full sm:w-96 px-4 py-3 rounded-xl bg-brand-surface border border-brand-border text-white focus:outline-none focus:border-brand-primary transition">
+        <div class="flex gap-2 sm:ml-auto">
+          <button id="filtroTodos" class="px-4 py-2 rounded-xl bg-brand-primary text-white text-sm font-bold hover:opacity-90">Todos</button>
+          <button id="filtroGratis" class="px-4 py-2 rounded-xl bg-brand-surface border border-brand-border text-white text-sm font-bold hover:border-brand-primary/50">Grátis</button>
+          <button id="filtroPago" class="px-4 py-2 rounded-xl bg-brand-surface border border-brand-border text-white text-sm font-bold hover:border-brand-primary/50">Pago</button>
+        </div>
+      </div>
+    </div>
+    <div id="livrosGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 reveal"></div>
+    <p id="totalLivros" class="text-center mt-8 text-slate-500 text-sm"></p>
+  </main>
+  <footer class="py-12 border-t border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-slate-500 text-sm">
+      <div>© 2026 Mouras-World · Mouras-Books</div>
+      <a href="../index.html" class="hover:text-white transition">← Voltar para Home</a>
+    </div>
+  </footer>
+  <script src="../assets/plan-gate.js"></script>
+  <script src="catalog200.js"></script>
+  <script>
+    (function(){
+      var books = window.catalogoLivros || [];
+      var grid = document.getElementById('livrosGrid');
+      var total = document.getElementById('totalLivros');
+      var busca = document.getElementById('buscaLivro');
+      var btnTodos = document.getElementById('filtroTodos');
+      var btnGratis = document.getElementById('filtroGratis');
+      var btnPago = document.getElementById('filtroPago');
+      var state = { filtro:'todos', busca:'' };
+
+      function render(){
+        grid.innerHTML = '';
+        var filtrados = books.filter(function(b){
+          var matchBusca = state.busca === '' || b.title.toLowerCase().includes(state.busca.toLowerCase()) || (b.nichoLabel||'').toLowerCase().includes(state.busca.toLowerCase());
+          var matchFiltro = state.filtro === 'todos' || (state.filtro === 'gratis' && b.price === 0) || (state.filtro === 'pago' && b.price > 0);
+          return matchBusca && matchFiltro;
+        });
+        total.textContent = filtrados.length + ' de ' + books.length + ' e-books';
+        filtrados.forEach(function(b){
+          var card = document.createElement('div');
+          card.className = 'glass-card rounded-2xl overflow-hidden group cursor-pointer hover:border-brand-primary/40 transition border-brand-border/30';
+          var precoTexto = b.price === 0 ? 'Grátis' : 'R$ ' + b.price + ',00';
+          card.innerHTML =
+            '<div class="h-48 flex items-center justify-center bg-brand-surface border-b border-brand-border/30 relative">' +
+              '<img src="' + (b.coverData||b.cover) + '" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition" alt="Capa ' + (b.title||'Livro') + '" onerror="this.style.display=\'none\'">' +
+              '<span class="absolute bottom-2 left-2 bg-brand-primary text-white px-3 py-1 rounded text-xs font-black">' + precoTexto + '</span>' +
+            '</div>' +
+            '<div class="p-4">' +
+              '<span class="text-[10px] uppercase tracking-wider font-bold text-brand-accent mb-1 block">' + (b.nichoLabel||'Geral') + '</span>' +
+              '<h4 class="font-bold text-white text-lg mb-2 line-clamp-2">' + b.title + '</h4>' +
+              '<p class="text-sm text-slate-400 mb-4 line-clamp-3">' + (b.desc||'') + '</p>' +
+              '<div class="flex gap-2">' +
+                '<a href="https://pay.bilion.com.br/4b4412f6-4409-466c-a527-ea77f2ee3b4c" target="_blank" class="flex-1 py-2.5 rounded-xl font-bold text-xs bg-brand-primary text-white hover:opacity-90 text-center">Ler grátis</a>' +
+                '<a href="https://pay.bilion.com.br/2ea12462-c265-46bb-8e9b-78636c4917db" target="_blank" class="px-4 py-2.5 rounded-xl font-bold text-xs border border-brand-accent text-brand-accent hover:bg-brand-accent/10 text-center">Versão completa</a>' +
+              '</div>' +
+            '</div>';
+          grid.appendChild(card);
+        });
+      }
+      // Funções de leitura e compra removidas - agora usam links diretos Bilion
+      busca.addEventListener('input', function(e){ state.busca = e.target.value; render(); });
+      btnTodos.addEventListener('click', function(){ state.filtro = 'todos'; render(); });
+      btnGratis.addEventListener('click', function(){ state.filtro = 'gratis'; render(); });
+      btnPago.addEventListener('click', function(){ state.filtro = 'pago'; render(); });
+      render();
+    })();
+  </script>
+  <script src="../assets/anim.js"></script>
+</body>
+</html>

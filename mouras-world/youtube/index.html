@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Integrado | Mouras-World</title>
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        colors: { brand: {
+          dark: '#0A0612', card: '#120B1E', surface: '#1A1030', border: '#241A3A',
+          primary: '#7C3AED', primaryHover: '#5B21B6', accent: '#C084FC', accentGlow: '#A855F7'
+        }},
+        fontFamily: { sans: ['Inter','system-ui','sans-serif'], display: ['Syne','Inter','sans-serif'] }
+      }}
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/anim.css">
+  <style>
+    body { background-color:#0A0612; color:#F1F0F5; font-family:'Inter',sans-serif; overflow-x:hidden; }
+    h1,h2,h3,h4,.font-display { font-family:'Syne','Inter',sans-serif; }
+    .brand-gradient-text { background:linear-gradient(135deg,#A855F7 0%,#7C3AED 50%,#5B21B6 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .accent-gradient-text { background:linear-gradient(135deg,#E9D5FF 0%,#C084FC 50%,#7C3AED 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .glass-card { background:rgba(18,11,30,0.75); backdrop-filter:blur(12px); border:1px solid rgba(124,58,237,0.2); }
+    .glass-card-hover:hover { border-color:rgba(168,85,247,0.5); transform:translateY(-3px); transition:all .25s ease; }
+    .badge-glow { box-shadow:0 0 15px rgba(124,58,237,0.3); }
+    @keyframes float { 0%,100%{ transform:translateY(0) } 50%{ transform:translateY(-14px) } }
+    .float { animation:float 6s ease-in-out infinite; }
+    .reveal { opacity:0; transform:translateY(24px); transition:all .6s ease; }
+    .reveal.in { opacity:1; transform:none; }
+    .blob { position:absolute; border-radius:9999px; filter:blur(80px); pointer-events:none; z-index:0; }
+  </style>
+</head>
+<body class="selection:bg-purple-500 selection:text-white">
+
+  <!-- RIBBON -->
+  <div class="bg-gradient-to-r from-brand-primary to-purple-700 text-white text-[11px] font-bold text-center py-1.5 px-4">
+    ✦ PRÉVIA — integração com YouTube em desenvolvimento. Participe do Laboratório e ajude a moldar.
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 glass-card border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-2.5 group shrink-0">
+        <img src="../assets/logo.png" alt="Mouras-World" class="w-9 h-9 object-contain group-hover:scale-105 transition-transform duration-300">
+        <div class="leading-none">
+          <span class="text-sm font-black tracking-wide text-white">MOURAS<span class="text-brand-primary">-WORLD</span></span>
+          <span class="text-[8px] uppercase tracking-[0.2em] text-brand-accent block font-semibold mt-0.5">YouTube</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 text-[13px] font-medium text-slate-300">
+        <a href="../index.html" class="hover:text-brand-primary transition">Início</a>
+        <a href="../comunidade/index.html" class="hover:text-brand-primary transition">Comunidade</a>
+        <a href="../laboratorio/index.html" class="hover:text-brand-primary transition">Laboratório</a>
+        <a href="../ia/index.html" class="hover:text-brand-primary transition">Moura.ai</a>
+      </nav>
+      <a href="../comunidade/index.html#entrar" class="hidden sm:flex px-4 py-2 rounded-lg font-bold text-[13px] bg-gradient-to-r from-brand-primary to-purple-700 text-white hover:from-purple-500 hover:to-brand-primary transition-all shadow-md items-center gap-1.5">
+        Entrar na Comunidade
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative pt-16 pb-20 overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(124,58,237,0.18),rgba(255,255,255,0))]"></div>
+    <div class="blob w-96 h-96 bg-brand-primary/15 -top-20 -left-24"></div>
+    <div class="blob w-80 h-80 bg-brand-accentGlow/10 top-10 -right-24"></div>
+    <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+      <div class="flex justify-center mb-5">
+        <div class="relative float">
+          <div class="absolute inset-0 bg-brand-accentGlow/30 rounded-full blur-3xl scale-110"></div>
+          <img src="../assets/logo.png" alt="Mouras-World" class="relative w-16 h-16 rounded-2xl object-contain bg-brand-primary/10 shadow-2xl shadow-brand-primary/40">
+        </div>
+      </div>
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-card border border-brand-primary/40 text-xs font-semibold text-brand-accent mb-5 badge-glow">
+        <span class="w-2 h-2 rounded-full bg-brand-primary animate-ping"></span>
+        Em desenvolvimento
+      </div>
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight mb-5">
+        <span class="brand-gradient-text">YouTube</span> integrado — publique direto
+      </h1>
+      <p class="text-lg text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed">
+        Conecte seu canal do YouTube e publique seus vídeos direto da Mouras-World. Monitore views, engajamento e crescimento em um só lugar.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="../comunidade/index.html#entrar" class="w-full sm:w-auto px-8 py-4 rounded-xl font-extrabold bg-gradient-to-r from-brand-primary via-purple-500 to-purple-700 text-white hover:opacity-95 shadow-xl transition-all">
+          Conectar meu canal
+        </a>
+        <a href="../laboratorio/index.html" class="w-full sm:w-auto px-8 py-4 rounded-xl font-bold bg-brand-card border border-brand-primary/50 text-white hover:border-brand-accent hover:text-brand-accent transition-all badge-glow">
+          🤝 Construir junto no Laboratório
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="py-14 bg-brand-dark border-t border-brand-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="glass-card glass-card-hover rounded-2xl p-6 reveal">
+          <div class="text-3xl mb-3">🔗</div>
+          <h3 class="text-lg font-bold text-white mb-2">1. Conecte seu canal</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">Autorize a Mouras-World a acessar seu canal do YouTube com um clique.</p>
+        </div>
+        <div class="glass-card glass-card-hover rounded-2xl p-6 reveal">
+          <div class="text-3xl mb-3">🎬</div>
+          <h3 class="text-lg font-bold text-white mb-2">2. Publique direto</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">Suba vídeos, Shorts e lives sem sair da plataforma.</p>
+        </div>
+        <div class="glass-card glass-card-hover rounded-2xl p-6 reveal">
+          <div class="text-3xl mb-3">📊</div>
+          <h3 class="text-lg font-bold text-white mb-2">3. Monitore crescimento</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">Views, inscritos, engajamento e receita — tudo no seu dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECURSOS -->
+  <section class="py-20 bg-brand-card border-t border-brand-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <h2 class="text-xs uppercase tracking-widest text-brand-accent font-bold mb-2">O que você ganha</h2>
+        <h3 class="text-3xl sm:text-4xl font-black text-white">Recursos do YouTube integrado</h3>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+        <div class="glass-card glass-card-hover rounded-2xl p-5 text-center"><div class="text-3xl mb-2">📺</div><div class="font-bold text-white text-sm">Upload direto</div><div class="text-[11px] text-slate-400 mt-1">Vídeos e Shorts</div></div>
+        <div class="glass-card glass-card-hover rounded-2xl p-5 text-center"><div class="text-3xl mb-2">📊</div><div class="font-bold text-white text-sm">Analytics</div><div class="text-[11px] text-slate-400 mt-1">Views e engajamento</div></div>
+        <div class="glass-card glass-card-hover rounded-2xl p-5 text-center"><div class="text-3xl mb-2">🔔</div><div class="font-bold text-white text-sm">Notificações</div><div class="text-[11px] text-slate-400 mt-1">Inscritos e comentários</div></div>
+        <div class="glass-card glass-card-hover rounded-2xl p-5 text-center"><div class="text-3xl mb-2">💰</div><div class="font-bold text-white text-sm">Monetização</div><div class="text-[11px] text-slate-400 mt-1">Receita do canal</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-brand-dark border-t border-brand-border py-10 text-xs text-slate-400">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-2">
+        <img src="../assets/logo.png" alt="Mouras-World" class="w-8 h-8 object-contain">
+        <span class="text-white font-black">MOURAS-WORLD</span>
+      </a>
+      <div>© 2026 Mouras-World · YouTube Integrado</div>
+      <a href="../index.html" class="hover:text-white transition">← Voltar ao início</a>
+    </div>
+  </footer>
+
+  <script src="../assets/plan-gate.js"></script>
+  <script src="../assets/anim.js"></script>
+</body>
+</html>

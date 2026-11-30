@@ -1,17 +1,38 @@
 # Estratégia
 
 > O que importa agora. Prioridades, metas, prazos.
-> O Claude usa isso pra decidir o que sugerir primeiro e o que adiar.
-> Atualize sempre que as prioridades mudarem.
 
-## Fase
-Lançamento Digital e Automação de Pedidos Locais.
+---
 
-## Prioridade principal
-Colocar a loja online no ar para facilitar a escolha de sabores e montagem dos centos por parte dos clientes da região do Jaraguá/Jardim Ipanema, automatizando o envio das informações de endereço, retirada e pagamento direto para o WhatsApp do atendente.
+## Fase atual
 
-## O que pode esperar
-Integrações automáticas com gateways de pagamento (ex: cobrança Pix automatizada por API), que serão avaliadas no futuro conforme o volume de pedidos crescer.
+Início de operação — Mouras-World está crescendo. Sem clientes fechados ainda, construindo portfólio e sistema de prospecção.
 
-## Contexto com prazo
-Lançar o link de acesso da loja online para divulgação nas redes sociais e status do WhatsApp até o fim desta semana.
+---
+
+## Objetivo principal
+
+Vender múltiplos sites simultaneamente, com qualidade — clientes que valorizem o trabalho e paguem pelo que recebem.
+
+---
+
+## Como está chegando lá
+
+- Sistema de prospecção ativa via WhatsApp com preview do site já criado (moura-hub.vercel.app/preview/*)
+- Sites de demonstração por nicho prontos pra enviar
+- Ferramentas de automação em `bots/` pra prospectar em escala sem perder qualidade
+
+---
+
+## Próximas prioridades
+
+1. Fechar os primeiros clientes usando os sites de demo como preview
+2. Montar mais sites de demo para novos nichos
+3. Automatizar a prospecção (Evolution API + bot WhatsApp)
+4. Construir reputação — depoimentos, cases, Google Meu Negócio
+
+---
+
+## O que tirar das costas
+
+Prospecção manual repetitiva — candidata a virar fluxo automático via `/mapear-rotinas`.

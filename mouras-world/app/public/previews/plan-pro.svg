@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="20%" r="85%">
+      <stop offset="0%" stop-color="#1c1133"/><stop offset="100%" stop-color="#0a0612"/>
+    </radialGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c084fc"/><stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.35"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <circle cx="960" cy="60" r="420" fill="url(#halo)"/>
+  <g opacity="0.10" stroke="#c084fc" stroke-width="1">
+    <path d="M0 140 H1920 M0 240 H1920 M0 900 H1920 M0 1000 H1920"/>
+  </g>
+
+  <text x="80" y="110" font-family="Inter, sans-serif" font-size="17" font-weight="700"
+        letter-spacing="4" fill="#c084fc">PLANO PRO</text>
+
+  <rect x="80" y="128" width="111" height="34" rx="17"
+        fill="url(#neon)" fill-opacity="0.18" stroke="#c084fc" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="97" y="150" font-family="Inter, sans-serif" font-size="14" font-weight="700"
+        letter-spacing="2" fill="#c084fc">6 MESES</text>
+
+  <text x="80" y="232" font-family="Syne, Inter, sans-serif" font-size="58" font-weight="800"
+        fill="#f1f0f5">Pro</text>
+  <text x="80" y="278" font-family="Inter, sans-serif" font-size="22" fill="#a09bb5">
+    6 meses · cobrança mensal · <tspan fill="#c084fc" font-weight="700">R$ 39,90/mês</tspan></text>
+
+  <g transform="translate(1540 78)">
+    <rect width="300" height="150" rx="22" fill="#120b1e" stroke="#7c3aed" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="150" y="78" font-family="Syne, Inter, sans-serif" font-size="64" font-weight="800"
+          text-anchor="middle" fill="url(#neon)">21</text>
+    <text x="150" y="112" font-family="Inter, sans-serif" font-size="15" text-anchor="middle"
+          fill="#a09bb5">recursos previstos no plano</text>
+  </g>
+
+  <rect x="80" y="292" width="1760" height="1" fill="#33264a"/>
+
+  <rect x="80" y="330" width="338" height="320" rx="20" fill="#120b1e" stroke="#33264a" stroke-width="1.5"/><rect x="80" y="330" width="338" height="6" rx="3" fill="#7c3aed"/><text x="100" y="370" font-family="Inter, sans-serif" font-size="19" font-weight="700" fill="#f1f0f5">IA e modelos</text><text x="398" y="370" font-family="Inter, sans-serif" font-size="15" text-anchor="end" fill="#7c3aed" font-weight="700">5 de 12</text><rect x="94" y="396" width="310" height="34" rx="8" fill="#1a1030" stroke="#7c3aed" stroke-opacity="0.35" stroke-width="1"/><circle cx="110" cy="413" r="3.5" fill="#7c3aed"/><text x="122" y="418" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Espaço de ferramentas de IA</text><rect x="94" y="436" width="310" height="34" rx="8" fill="#1a1030" stroke="#7c3aed" stroke-opacity="0.35" stroke-width="1"/><circle cx="110" cy="453" r="3.5" fill="#7c3aed"/><text x="122" y="458" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Biblioteca de prompts</text><rect x="94" y="476" width="310" height="34" rx="8" fill="#1a1030" stroke="#7c3aed" stroke-opacity="0.35" stroke-width="1"/><circle cx="110" cy="493" r="3.5" fill="#7c3aed"/><text x="122" y="498" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Organizador de ideias</text><rect x="94" y="516" width="310" height="34" rx="8" fill="#1a1030" stroke="#7c3aed" stroke-opacity="0.35" stroke-width="1"/><circle cx="110" cy="533" r="3.5" fill="#7c3aed"/><text x="122" y="538" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Pesquisa assistida</text><rect x="94" y="556" width="310" height="34" rx="8" fill="#1a1030" stroke="#7c3aed" stroke-opacity="0.35" stroke-width="1"/><circle cx="110" cy="573" r="3.5" fill="#7c3aed"/><text x="122" y="578" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Resumo de conteúdos</text><rect x="436" y="330" width="338" height="320" rx="20" fill="#120b1e" stroke="#33264a" stroke-width="1.5"/><rect x="436" y="330" width="338" height="6" rx="3" fill="#a855f7"/><text x="456" y="370" font-family="Inter, sans-serif" font-size="19" font-weight="700" fill="#f1f0f5">Criação de conteúdo</text><text x="753" y="370" font-family="Inter, sans-serif" font-size="15" text-anchor="end" fill="#a855f7" font-weight="700">5 de 12</text><rect x="450" y="396" width="310" height="34" rx="8" fill="#1a1030" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1"/><circle cx="466" cy="413" r="3.5" fill="#a855f7"/><text x="478" y="418" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Ideias de conteúdo</text><rect x="450" y="436" width="310" height="34" rx="8" fill="#1a1030" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1"/><circle cx="466" cy="453" r="3.5" fill="#a855f7"/><text x="478" y="458" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Legendas e textos curtos</text><rect x="450" y="476" width="310" height="34" rx="8" fill="#1a1030" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1"/><circle cx="466" cy="493" r="3.5" fill="#a855f7"/><text x="478" y="498" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Roteiros curtos</text><rect x="450" y="516" width="310" height="34" rx="8" fill="#1a1030" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1"/><circle cx="466" cy="533" r="3.5" fill="#a855f7"/><text x="478" y="538" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Calendário editorial</text><rect x="450" y="556" width="310" height="34" rx="8" fill="#1a1030" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1"/><circle cx="466" cy="573" r="3.5" fill="#a855f7"/><text x="478" y="578" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Posts para redes sociais</text><rect x="791" y="330" width="338" height="320" rx="20" fill="#120b1e" stroke="#33264a" stroke-width="1.5"/><rect x="791" y="330" width="338" height="6" rx="3" fill="#c084fc"/><text x="811" y="370" font-family="Inter, sans-serif" font-size="19" font-weight="700" fill="#f1f0f5">Automação e bots</text><text x="1109" y="370" font-family="Inter, sans-serif" font-size="15" text-anchor="end" fill="#c084fc" font-weight="700">4 de 11</text><rect x="805" y="396" width="310" height="34" rx="8" fill="#1a1030" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1"/><circle cx="821" cy="413" r="3.5" fill="#c084fc"/><text x="833" y="418" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Checklists de fluxo</text><rect x="805" y="436" width="310" height="34" rx="8" fill="#1a1030" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1"/><circle cx="821" cy="453" r="3.5" fill="#c084fc"/><text x="833" y="458" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Modelos de automação</text><rect x="805" y="476" width="310" height="34" rx="8" fill="#1a1030" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1"/><circle cx="821" cy="493" r="3.5" fill="#c084fc"/><text x="833" y="498" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Bot de dúvidas frequentes</text><rect x="805" y="516" width="310" height="34" rx="8" fill="#1a1030" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1"/><circle cx="821" cy="533" r="3.5" fill="#c084fc"/><text x="833" y="538" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Bot de atendimento</text><rect x="1147" y="330" width="338" height="320" rx="20" fill="#120b1e" stroke="#33264a" stroke-width="1.5"/><rect x="1147" y="330" width="338" height="6" rx="3" fill="#8b5cf6"/><text x="1167" y="370" font-family="Inter, sans-serif" font-size="19" font-weight="700" fill="#f1f0f5">Academy e aprendizado</text><text x="1464" y="370" font-family="Inter, sans-serif" font-size="15" text-anchor="end" fill="#8b5cf6" font-weight="700">4 de 10</text><rect x="1161" y="396" width="310" height="34" rx="8" fill="#1a1030" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1"/><circle cx="1177" cy="413" r="3.5" fill="#8b5cf6"/><text x="1189" y="418" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Trilha de IA para iniciantes</text><rect x="1161" y="436" width="310" height="34" rx="8" fill="#1a1030" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1"/><circle cx="1177" cy="453" r="3.5" fill="#8b5cf6"/><text x="1189" y="458" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Aulas de prompts</text><rect x="1161" y="476" width="310" height="34" rx="8" fill="#1a1030" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1"/><circle cx="1177" cy="493" r="3.5" fill="#8b5cf6"/><text x="1189" y="498" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Projetos guiados</text><rect x="1161" y="516" width="310" height="34" rx="8" fill="#1a1030" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1"/><circle cx="1177" cy="533" r="3.5" fill="#8b5cf6"/><text x="1189" y="538" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Criação com IA</text><rect x="1502" y="330" width="338" height="320" rx="20" fill="#120b1e" stroke="#33264a" stroke-width="1.5"/><rect x="1502" y="330" width="338" height="6" rx="3" fill="#d8b4fe"/><text x="1522" y="370" font-family="Inter, sans-serif" font-size="19" font-weight="700" fill="#f1f0f5">Organização e resultados</text><text x="1820" y="370" font-family="Inter, sans-serif" font-size="15" text-anchor="end" fill="#d8b4fe" font-weight="700">3 de 10</text><rect x="1516" y="396" width="310" height="34" rx="8" fill="#1a1030" stroke="#d8b4fe" stroke-opacity="0.35" stroke-width="1"/><circle cx="1532" cy="413" r="3.5" fill="#d8b4fe"/><text x="1544" y="418" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Painel de projetos</text><rect x="1516" y="436" width="310" height="34" rx="8" fill="#1a1030" stroke="#d8b4fe" stroke-opacity="0.35" stroke-width="1"/><circle cx="1532" cy="453" r="3.5" fill="#d8b4fe"/><text x="1544" y="458" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Metas e progresso</text><rect x="1516" y="476" width="310" height="34" rx="8" fill="#1a1030" stroke="#d8b4fe" stroke-opacity="0.35" stroke-width="1"/><circle cx="1532" cy="493" r="3.5" fill="#d8b4fe"/><text x="1544" y="498" font-family="Inter, sans-serif" font-size="13" fill="#e8e6f2">Organização de tarefas</text>
+
+  <rect x="80" y="700" width="1760" height="210" rx="22" fill="#120b1e" stroke="#33264a"/>
+  <text x="114" y="750" font-family="Inter, sans-serif" font-size="20" font-weight="700"
+        fill="#f1f0f5">Mais opções para criar, estudar e testar rotinas com o mesmo conjunto de categorias.</text>
+  <text x="114" y="796" font-family="Inter, sans-serif" font-size="17" fill="#a09bb5">
+    Calls: 1–2 sessões em grupo por fim de semana</text>
+  <text x="114" y="834" font-family="Inter, sans-serif" font-size="17" fill="#a09bb5">
+    Comparativo: Essencial 12 · Pro 21 · Max 36 · Infinity 55</text>
+  <text x="114" y="876" font-family="Inter, sans-serif" font-size="14" fill="#6f6a85">
+    Prévia conceitual dos recursos previstos. Nenhuma cobrança é iniciada por esta tela.</text>
+
+  <text x="1840" y="1040" font-family="Inter, sans-serif" font-size="16"
+        text-anchor="end" fill="#6f6a85">Mouras-World · Área do membro</text>
+</svg>
